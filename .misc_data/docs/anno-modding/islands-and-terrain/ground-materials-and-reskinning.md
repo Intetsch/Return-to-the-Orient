@@ -25,7 +25,7 @@ How a terrain material set reaches the game from a mod, how the ground shader us
 - `MaterialIDs2`: int32 per tile (= block of 2 x 2 texels, x-fastest, 320x320 on a 320 island), six 5-bit material IDs. `MaterialAlphas2`: int32 per texel (two texels per tile side), six 5-bit alphas (0-31).
 - Coverage = bilinear sum of `alpha / 31` of the slots that hold the material. `alpha = saturate(sharp * (diffuse.a - 1) + (sharp + 1) * coverage)`. UV = world / `Repetition`, V flipped. Materials are drawn in the order of the set.
 - ID 0 can be a padding slot when the set does not declare it. Padding slots may carry alpha 31, and the game draws undeclared IDs last. Set their alpha to 0.
-- **`UsedMaterialBits`** of the mesh nodes (one bit per ID) must list every painted material on EVERY node, also on mesh levels 0 and 1 that have no vertices. The game bakes the ground from these bits.
+- **`UsedMaterialBits`** of the mesh nodes (one bit per ID) must list every painted material on EVERY node, also on mesh levels 0 and 1 that have no vertices. The game bakes the ground from these bits. Vanilla gives nodes smaller than 8 tiles (levels 0 to 2) the bits of their whole 8 x 8 block.
 - Blend layers with soft edges. Shares that jump between neighbouring samples of the material map show as blocks; blur them.
 - Terrain diffuse textures are BC7, `<name>_diff_<mip>.dds`.
 
@@ -89,6 +89,8 @@ Three edits, the same way New World Expanded (Taludas) and Return to the Orient 
 
 Also needed:
 
+- **Count the painted IDs per island before you reuse a set.** An ID that is a rare accent on most islands can be the base layer of another one (ID 0 on Kidusi Anitoni). If the set declares it late, it covers the sand. Fix: a copy of the set with that ID first.
+- Props of type `Terrain` (dirt planes, rocks) name their own ground textures (`cPropTerrainDiffuseTex`). A dirt plane needs a copy with the new sand. Their shader does not cut by the alpha of the diffuse texture.
 - A reskin can map the material IDs of one region to another and keep the alphas: the painted layout stays.
 - The ground cover baked into the `.tmc` meshes (`GroundObjects`: jungle flowers, water plants) carries prop names too. Give it the new names or remove it.
 - Remove herds, corals, quest markers and region-specific slots that do not fit, and swap mine slots to those of the target region (Old World 1000029 -> Arctic 116037, see [mine-slot-geometry.md](mine-slot-geometry.md)). Placed animals: [wild-animals.md](wild-animals.md).
@@ -117,5 +119,7 @@ Also needed:
   nested cfgs included.
 - **Compare model footprints before swapping a GUID.** Islands contain miniature models: the Enbesa huts on Angereb are 0.7-1.7 wide, tier-2 houses 1.4-2.9, tents 0.6-0.9 at scale about 2, while a buildable house is about 3 wide. Swapped at the old scale, houses were about twice too big, hung over edges and cut into each other.
   Fix: per object choose the model and a 0/90 degree turn, scale uniformly to fit the old footprint box (cap 1.25), align the box centres.
+- **Quest islands hide terrain under scenery.** On Kidusi Anitoni the dig pit is closed by a dirt plane (`VisualQuestSessionObject` 128878) that the quest removes. To keep it closed, place a plain VisualObject copy instead.
+- Some placed lights (114222) are pure light sources without a mesh. Do not swap them for lamp models.
 - Cloth colours of the Kahina tents are `cDiffuseColor` dyes in the cfg, not textures.
 - Whole-island preview: load every placed VisualObject cfg at its Position/Orientation (xyzw) with its variation into a renderer (the Orient used `.misc_data/tools/ornament_icons/render.js`, in the Return to the Orient repo). Pass a `view` by hand there, since `Math.max(...array)` overflows with about 1 million triangles.
