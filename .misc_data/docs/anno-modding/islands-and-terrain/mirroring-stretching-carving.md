@@ -29,6 +29,19 @@ A plain reflection (Direction d -> -d) keeps an object's local z axis and flips 
 - **Tilted waterfall sheets:** right-multiply the half turn (`reflect(q)` times yaw pi). Left-multiplying turns the sheet upward and gives a white foam blob in game. Even after that fix a white sheet stayed; which local axis the water flows along was never settled.
   The way out was to drop the tilted waterfall meshes and keep the upright ones.
 
+### Finished scenery: turn each model the better way
+
+An island full of kit parts (walls, stairs, piers, a large composed building) can be mirrored although the models themselves cannot:
+
+- Sample every placed model's surface and compare it with itself flipped left-right and front-back about its box centre. Left-right symmetric: Direction -d. Front-back symmetric: pi - d, quaternion (z, w, x, y). Prefer -d unless the other is clearly better.
+- **Shift models whose box is not centred on the origin:** by -2 x box centre along the flipped local axis, times the scale. Otherwise joints open by twice the offset.
+- **Check loose rocks (PropGrid) next to stairs, walls and paths.** They are turned too, not mirrored, and boulders are lopsided: two of them ended up on top of a staircase. Shift them by hand.
+- What fits neither way needs a mirrored mesh. On a vanilla third-party island with 1200 objects that was one irregular ground cover.
+- **Mirror about a diagonal** by mirroring x -> S - x and changing the map element's `Rotation90`: 2 -> 3 (or 0 -> 1) mirrors about x + z = const of the island file, so a harbour on that diagonal keeps its coast.
+- Write positions in the unmirrored layout and mirror as the last build step. Hand-placed lists then stay valid.
+
+Checked in renders and by mirroring back, not in game.
+
 ### Height pages: the mistake to avoid
 
 - **Symptom:** streaky shadows on the ground around buildings, seen up close. One side of a settlement is fine, the other bad; it depends on the slope, and it affects every building on mirrored terrain.
@@ -50,6 +63,13 @@ Stretch only above the beach so the coast keeps working: `h' = 1 + k (h - 1)` fo
 2. Apply it to all five places that store height, tilt the `.tmc` normals by the slope of the difference, and move props and objects in the area.
 3. For the `.ctt` pages use the **bilinear reading of the changes made to the coarse samples** as the delta. Then `page - coarse` stays what it was. Applying your analytic shape directly leaves mismatches.
 4. Let the build stop when the stamp is older than the settings.
+
+**A ground cover object over a pit** (excavation covers): models with terrain adaption drop into the pit below it. Two ways out, both untested in game:
+
+- Keep the cover: raise only the two coarse height maps (gamedata `TerrainManager/HeightMap`, rd3d `CoarseHeightMap`) and `MaxYArray` to a little under the cover and leave the `.ctt` pages, so the drawn ground stays hidden.
+- Turn the cover into terrain: sample its surface at every height-map vertex, take the higher one of cover and ground with a soft crease between, and write that to both coarse maps, `MaxYArray`, the `.tmc` vertices and normals and the `.ctt` pages.
+  Then repaint (the pit's rock and mud lie under the new sand), delete the objects and PropGrid instances whose top is below the new ground, and take the objects out of their groups too.
+- `mapimage`, `gamemapimage` and `activemapimage` keep showing the old ground until they are retouched.
 
 Terrain cannot be cut with an object, except for the visual holes in [paths-and-terrain-cutouts.md](paths-and-terrain-cutouts.md). A local dent at run time is only possible as a raised ring of earth on top of the ground (terrain adaption: [cfg-files.md](../models/cfg-files.md)).
 

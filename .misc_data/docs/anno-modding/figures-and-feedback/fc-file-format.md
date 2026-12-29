@@ -63,6 +63,8 @@ The file is XML-like text, but `CDATA[...]` blocks hold raw binary: an int32 byt
 | 0 | keeps the dummy's y | water buildings, harbour decks, scaffold decks |
 | 1 | adds the dummy's y on top of the terrain height | land buildings, ground spots |
 
+- Mode 0 is relative to the **object's own height**, not to the ground under the figure. A vanilla talk group (mode 0, figures up to 3 units from the middle) placed on a slope therefore has some figures floating
+  and others sunk in. For land with a slope use a copy of the `.fc` with mode 1 and y 0 (the `_at` files of the vanilla groups are mode 0 too).
 - Mode 1 with a small platform y makes units float: the bazaar's 0.10-0.12 platform heights floated until y was set to 0. Raised spots with mode 1 and
   y ≈ 1 (bath pools, terrace) sit right.
 - In-game tests on land buildings (bath house, bazaars) showed mode 0 actors invisible and mode 1 actors visible. This is **not a general rule**: vanilla land
@@ -113,6 +115,7 @@ Vanilla multiplies some figures by a foreign, larger group (80 vanilla configs; 
 | STACK | figures of two configs start on one dummy (vanilla hides them in a hall; in the open they overlap) | one dummy each |
 | CLOSE | two standing places nearer than about 0.2 (cattle 0.3) | move one |
 | THROUGH | a walk passes nearer than 0.10 - 0.13 to another figure's place | move the place or a way point |
+| AIR | a figure plays a sit sequence (5500 / 5501) with no seat under it, or with its shins in something | put the dummy before a seat: [placing-people.md](placing-people.md) |
 
 - A gap in the dummy names stacks figures too, see "Dummies". So does an inverted FeedbackBlocker: [blockers-and-gates.md](../models/blockers-and-gates.md).
 - Not a fault: carriers of several configs stopping at one dummy of a shared route. They are let out one after the other, as in every vanilla warehouse.
