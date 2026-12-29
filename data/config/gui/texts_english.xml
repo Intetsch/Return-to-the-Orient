@@ -7826,5 +7826,270 @@
       <!-- Text | Alt Region Name | Region: Wadi Al Zahir -->
       <Text>Region: Wadi Al Zahir</Text>
     </Text>
+    <Text>
+      <GUID>1404005251</GUID>
+      <!-- A7_QuestDecision | Orient_TechTest_1_SetFlag | Tech Test 1: Set the Flag -->
+      <Text>Tech Test 1: Set the Flag</Text>
+    </Text>
+    <Text>
+      <GUID>1404005252</GUID>
+      <!-- A7_QuestDecision | Orient_TechTest_2_CheckFlag | Tech Test 2: Check the Flag -->
+      <Text>Tech Test 2: Check the Flag</Text>
+    </Text>
+    <Text>
+      <GUID>1404005253</GUID>
+      <!-- Text | Orient_TechTest_1_Story | Technical test, not part of the story. Answer 1 sets the flag, answer 2 does not. -->
+      <Text>Technical test, not part of the story. Answer 1 sets the flag, answer 2 does not.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005254</GUID>
+      <!-- Text | Orient_TechTest_1_Fluff | Should the flag be set? -->
+      <Text>Should the flag be set?</Text>
+    </Text>
+    <Text>
+      <GUID>1404005255</GUID>
+      <!-- Text | Orient_TechTest_1_Answer1 | Answer 1: Set the flag. -->
+      <Text>Answer 1: Set the flag.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005256</GUID>
+      <!-- Text | Orient_TechTest_1_Answer2 | Answer 2: Do not set the flag. -->
+      <Text>Answer 2: Do not set the flag.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005257</GUID>
+      <!-- Text | Orient_TechTest_1_Objective | Choose an answer (test 1) -->
+      <Text>Choose an answer (test 1)</Text>
+    </Text>
+    <Text>
+      <GUID>1404005258</GUID>
+      <!-- Text | Orient_TechTest_2_Story | Technical test, not part of the story. Answer 1 is only available if the flag was set in test 1. Answer 2 is always available. -->
+      <Text>Technical test, not part of the story. Answer 1 is only available if the flag was set in test 1. Answer 2 is always available.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005259</GUID>
+      <!-- Text | Orient_TechTest_2_Fluff | Is the flag set? -->
+      <Text>Is the flag set?</Text>
+    </Text>
+    <Text>
+      <GUID>1404005260</GUID>
+      <!-- Text | Orient_TechTest_2_Answer1 | Answer 1: Only with the flag. -->
+      <Text>Answer 1: Only with the flag.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005261</GUID>
+      <!-- Text | Orient_TechTest_2_Answer2 | Answer 2: Always available. -->
+      <Text>Answer 2: Always available.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005262</GUID>
+      <!-- Text | Orient_TechTest_2_Objective | Choose an answer (test 2) -->
+      <Text>Choose an answer (test 2)</Text>
+    </Text>
+    <Text>
+      <GUID>1404005263</GUID>
+      <!-- Text | Orient_TechTest_2_LockedHint | The flag is not set. Choose answer 1 in tech test 1 first. -->
+      <Text>The flag is not set. Choose answer 1 in tech test 1 first.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005272</GUID>
+      <!-- A7_QuestDecision | Orient_Story_S01_Map | The Scraped Name -->
+      <Text>The Scraped Name</Text>
+    </Text>
+    <Text>
+      <GUID>1404005273</GUID>
+      <!-- Quest | Orient_Story_S02_Stones | The Dry Shaft -->
+      <Text>The Dry Shaft</Text>
+    </Text>
+    <Text>
+      <GUID>1404005274</GUID>
+      <!-- Quest | Orient_Story_S03a_Dates | A Guest's Gift -->
+      <Text>A Guest's Gift</Text>
+    </Text>
+    <Text>
+      <GUID>1404005275</GUID>
+      <!-- A7_QuestDecision | Orient_Story_S03b_Coffee | Coffee with Karim -->
+      <Text>Coffee with Karim</Text>
+    </Text>
+    <Text>
+      <GUID>1404005276</GUID>
+      <!-- Quest | Orient_Story_S04_Elders | The Old Ones Are Silent -->
+      <Text>The Old Ones Are Silent</Text>
+    </Text>
+    <Text>
+      <GUID>1404005280</GUID>
+      <!-- QuestObject | Orient_Story_S02_Stone1 | Inscribed Stone -->
+      <Text>Inscribed Stone</Text>
+    </Text>
+    <Text>
+      <GUID>1404005281</GUID>
+      <!-- QuestObject | Orient_Story_S02_Stone2 | Inscribed Stone -->
+      <Text>Inscribed Stone</Text>
+    </Text>
+    <Text>
+      <GUID>1404005282</GUID>
+      <!-- QuestObject | Orient_Story_S02_Stone3 | Inscribed Stone -->
+      <Text>Inscribed Stone</Text>
+    </Text>
+    <Text>
+      <GUID>1404005290</GUID>
+      <!-- Text | Orient_Story_S01_Story | &lt;b&gt;Governor Al-Zahir IX has asked for you, and for you alone.&lt;/b&gt; On his table lies the map the Sultan sent with your charter. The coast is drawn with great care, and so are the wells. Only in one place has the paper been scraped thin. -->
+      <Text>&lt;b&gt;Governor Al-Zahir IX has asked for you, and for you alone.&lt;/b&gt; On his table lies the map the Sultan sent with your charter. The coast is drawn with great care, and so are the wells. Only in one place has the paper been scraped thin.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005291</GUID>
+      <!-- Text | Orient_Story_S01_Objective | Speak with Governor Al-Zahir IX -->
+      <Text>Speak with Governor Al-Zahir IX</Text>
+    </Text>
+    <Text>
+      <GUID>1404005292</GUID>
+      <!-- Text | Orient_Story_S01_Map | I have been left a title, my friend. What it is for is written nowhere.&lt;br/&gt;My family has governed Wadi Al Zahir for nine generations, and in all that time there was nothing here to govern. Now the Sultan sends you, and with you this map. Hold it up to the light. There, in the middle of the valley. Do you see it? -->
+      <Text>I have been left a title, my friend. What it is for is written nowhere.&lt;br/&gt;My family has governed Wadi Al Zahir for nine generations, and in all that time there was nothing here to govern. Now the Sultan sends you, and with you this map. Hold it up to the light. There, in the middle of the valley. Do you see it?</Text>
+    </Text>
+    <Text>
+      <GUID>1404005293</GUID>
+      <!-- Text | Orient_Story_S01_AskName | Someone has scraped a name away. -->
+      <Text>Someone has scraped a name away.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005294</GUID>
+      <!-- Text | Orient_Story_S01_AskError | Perhaps the mapmaker made a mistake. -->
+      <Text>Perhaps the mapmaker made a mistake.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005295</GUID>
+      <!-- Text | Orient_Story_S01_ReplyName | So I am not imagining it. A river, a hill or a well is not scraped away. Only a place where people lived has a name worth hiding.&lt;br/&gt;I asked the capital. They replied that the map is complete. -->
+      <Text>So I am not imagining it. A river, a hill or a well is not scraped away. Only a place where people lived has a name worth hiding.&lt;br/&gt;I asked the capital. They replied that the map is complete.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005296</GUID>
+      <!-- Text | Orient_Story_S01_ReplyError | A mapmaker who errs draws a new line. He does not take a knife and scrape until the paper all but tears.&lt;br/&gt;I asked the capital. They replied that the map is complete. -->
+      <Text>A mapmaker who errs draws a new line. He does not take a knife and scrape until the paper all but tears.&lt;br/&gt;I asked the capital. They replied that the map is complete.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005297</GUID>
+      <!-- Text | Orient_Story_S01_End | I will keep my eyes open. -->
+      <Text>I will keep my eyes open.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005298</GUID>
+      <!-- Text | Orient_Story_S02_Story | &lt;b&gt;The workers at the noria have put down their shovels.&lt;/b&gt; Beneath the sand they struck stones that no wind has shaped: hewn, joined and covered in worn characters. Someone drew water on this very spot long before you. Three of the stones still stand near the noria. -->
+      <Text>&lt;b&gt;The workers at the noria have put down their shovels.&lt;/b&gt; Beneath the sand they struck stones that no wind has shaped: hewn, joined and covered in worn characters. Someone drew water on this very spot long before you. Three of the stones still stand near the noria.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005299</GUID>
+      <!-- Text | Orient_Story_S02_Objective | Find the inscribed stones near your noria -->
+      <Text>Find the inscribed stones near your noria</Text>
+    </Text>
+    <Text>
+      <GUID>1404005300</GUID>
+      <!-- Text | Orient_Story_S02_Hint | The three stones stand upright in the sand, not far from one of your norias. Click them to examine them. -->
+      <Text>The three stones stand upright in the sand, not far from one of your norias. Click them to examine them.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005301</GUID>
+      <!-- Text | Orient_Story_S03_Story | &lt;b&gt;Nobody at your noria can read the characters, but everybody knows who can.&lt;/b&gt; Karim keeps the old caravanserai, as his fathers did before him. He is expected at Madame Kahina's harbour, and he would gladly take coffee with you there. He merely lets it be known that a guest does not arrive empty-handed. -->
+      <Text>&lt;b&gt;Nobody at your noria can read the characters, but everybody knows who can.&lt;/b&gt; Karim keeps the old caravanserai, as his fathers did before him. He is expected at Madame Kahina's harbour, and he would gladly take coffee with you there. He merely lets it be known that a guest does not arrive empty-handed.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005302</GUID>
+      <!-- Text | Orient_Story_S03_Objective | Bring 10 t of dates to Madame Kahina's Harbour -->
+      <Text>Bring 10 t of dates to Madame Kahina's Harbour</Text>
+    </Text>
+    <Text>
+      <GUID>1404005303</GUID>
+      <!-- Text | Orient_Story_S03_Hint | Load the dates onto a ship and send it to Madame Kahina's Harbour in Wadi Al Zahir. -->
+      <Text>Load the dates onto a ship and send it to Madame Kahina's Harbour in Wadi Al Zahir.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005304</GUID>
+      <!-- Text | Orient_Story_S03b_Story | &lt;b&gt;Smoke, carpets, and a pot of coffee that has clearly been waiting for you.&lt;/b&gt; Karim has spread out your copy of the inscription and weighted it down with your own dates. He takes his time. -->
+      <Text>&lt;b&gt;Smoke, carpets, and a pot of coffee that has clearly been waiting for you.&lt;/b&gt; Karim has spread out your copy of the inscription and weighted it down with your own dates. He takes his time.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005305</GUID>
+      <!-- Text | Orient_Story_S03b_Objective | Drink coffee with Karim -->
+      <Text>Drink coffee with Karim</Text>
+    </Text>
+    <Text>
+      <GUID>1404005306</GUID>
+      <!-- Text | Orient_Story_S03b_Coffee | Sit, sahib, sit! Good dates. One hand washes the other, is that not so?&lt;br/&gt;Now, your stones. You expected a prayer, perhaps, or the name of a king. It is neither. It is a number. So many norias may turn in this valley, it says, and not one more. -->
+      <Text>Sit, sahib, sit! Good dates. One hand washes the other, is that not so?&lt;br/&gt;Now, your stones. You expected a prayer, perhaps, or the name of a king. It is neither. It is a number. So many norias may turn in this valley, it says, and not one more.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005307</GUID>
+      <!-- Text | Orient_Story_S03b_AskNumber | How many norias, exactly? -->
+      <Text>How many norias, exactly?</Text>
+    </Text>
+    <Text>
+      <GUID>1404005308</GUID>
+      <!-- Text | Orient_Story_S03b_AskWho | Who would carve such a thing in stone? -->
+      <Text>Who would carve such a thing in stone?</Text>
+    </Text>
+    <Text>
+      <GUID>1404005309</GUID>
+      <!-- Text | Orient_Story_S03b_ReplyNumber | Ah. The number itself costs more than dates, sahib.&lt;br/&gt;Do not look at me like that. I will tell you something for free: whoever carved it was not counting for himself. He was counting for those who would come after him. -->
+      <Text>Ah. The number itself costs more than dates, sahib.&lt;br/&gt;Do not look at me like that. I will tell you something for free: whoever carved it was not counting for himself. He was counting for those who would come after him.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005310</GUID>
+      <!-- Text | Orient_Story_S03b_ReplyWho | Someone who no longer trusted paper. Paper can be scraped clean, sahib. Stone has to be buried.&lt;br/&gt;And the number itself? That costs more than dates. -->
+      <Text>Someone who no longer trusted paper. Paper can be scraped clean, sahib. Stone has to be buried.&lt;br/&gt;And the number itself? That costs more than dates.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005311</GUID>
+      <!-- Text | Orient_Story_S03b_End | Then I will ask those who have always lived here. -->
+      <Text>Then I will ask those who have always lived here.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005312</GUID>
+      <!-- Text | Orient_Story_S04_Story | &lt;b&gt;A tent full of voices falls silent the moment you ask about the city.&lt;/b&gt; The old ones study their tea, and the children are sent outside. Not here, someone murmurs, not in front of everyone. Perhaps the Nomads will say more in their own homes. -->
+      <Text>&lt;b&gt;A tent full of voices falls silent the moment you ask about the city.&lt;/b&gt; The old ones study their tea, and the children are sent outside. Not here, someone murmurs, not in front of everyone. Perhaps the Nomads will say more in their own homes.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005313</GUID>
+      <!-- Text | Orient_Story_S04_Objective | Visit Nomad houses and ask about the city -->
+      <Text>Visit Nomad houses and ask about the city</Text>
+    </Text>
+    <Text>
+      <GUID>1404005314</GUID>
+      <!-- Text | Orient_Story_S04_Hint | Click three different Nomad houses in Wadi Al Zahir. -->
+      <Text>Click three different Nomad houses in Wadi Al Zahir.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005315</GUID>
+      <!-- Text | Orient_Story_S04_Summary | A Nomad answers your question. -->
+      <Text>A Nomad answers your question.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005316</GUID>
+      <!-- AudioText | Orient_Story_S04_House1 | A city? There is sand here, and there are goats. My grandfather said the same, and he always looked at the ground when he said it. -->
+      <Text>A city? There is sand here, and there are goats. My grandfather said the same, and he always looked at the ground when he said it.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005317</GUID>
+      <!-- AudioText | Orient_Story_S04_House2 | We do not speak its name. Not because it is forbidden, but because nobody can tell you what it was. -->
+      <Text>We do not speak its name. Not because it is forbidden, but because nobody can tell you what it was.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005318</GUID>
+      <!-- AudioText | Orient_Story_S04_House3 | Among ourselves we call it the city that drank everything. First it drank the wells, then the fields, and in the end itself. And now you are building norias. -->
+      <Text>Among ourselves we call it the city that drank everything. First it drank the wells, then the fields, and in the end itself. And now you are building norias.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005319</GUID>
+      <!-- Text | Orient_Story_Tip_Objective | Tip -->
+      <Text>Tip</Text>
+    </Text>
+    <Text>
+      <GUID>1404005320</GUID>
+      <!-- Text | Orient_Story_Tip_Noria | &lt;b&gt;Water for your fields&lt;/b&gt;&lt;br/&gt;A noria only pumps water into canals. Lead them from the noria to your fields. Norias need some distance from each other, or the ground runs dry. -->
+      <Text>&lt;b&gt;Water for your fields&lt;/b&gt;&lt;br/&gt;A noria only pumps water into canals. Lead them from the noria to your fields. Norias need some distance from each other, or the ground runs dry.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005321</GUID>
+      <!-- Text | Orient_Story_Tip_Delivery | &lt;b&gt;Deliveries by ship&lt;/b&gt;&lt;br/&gt;Load the requested goods at your harbour and send the ship here. The cargo is handed over when it arrives. -->
+      <Text>&lt;b&gt;Deliveries by ship&lt;/b&gt;&lt;br/&gt;Load the requested goods at your harbour and send the ship here. The cargo is handed over when it arrives.</Text>
+    </Text>
   </ModOp>
 </ModOps>
