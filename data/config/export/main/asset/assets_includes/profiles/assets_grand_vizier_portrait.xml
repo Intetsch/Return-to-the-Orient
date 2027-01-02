@@ -1,0 +1,48 @@
+<ModOps>
+
+    <!-- Today's Grand Vizier in the story, decision dialogs only. Model: Lord Richard Northburg in oriental dress from Anno 1404 -->
+    <ModOp Type="addNextSibling" GUID="114620">
+        <Asset>
+            <Template>Portrait</Template>
+            <Values>
+                <Portrait>
+                    <PortraitName>1404005369</PortraitName>
+                    <IsFemale>0</IsFemale>
+                </Portrait>
+                <Standard>
+                    <GUID>1404005354</GUID>
+                    <Name>portrait_orient_grand_vizier</Name>
+                    <IconFilename>data/ui/2kimages/main/profiles/portrait_orient_grand_vizier.png</IconFilename>
+                </Standard>
+                <Mesh />
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/portraits/1404/grand_vizier/grand_vizier.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+                <Locked />
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="addNextSibling" GUID="114117">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404005369</GUID>
+                    <Name>Portrait name: Grand Vizier</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Grand Vizier</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+</ModOps>

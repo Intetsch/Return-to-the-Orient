@@ -50,3 +50,5 @@ Asset XML: `data/config/export/main/asset/assets_includes/audio/`. Banks: `data/
 - `.misc_data/tools/wwise_audio/music_state_patch.py` on that branch splices the switch containers into the shipped bank, because the project cannot be regenerated. It must run on the original bank.
 - A further step was only designed, not committed: output bus → `MUSIC_ingame`, the three slider curves flattened, container volume -7 → +1 dB. With it the music would duck like vanilla music. See [wwise-buses-and-music.md](../anno-modding/effects-and-audio/wwise-buses-and-music.md).
 - A test for overriding the vanilla Init bank (VO → MUSIC_ingame -96 instead of -4) was prepared as a separate submod. Its result is unknown, and it is not in the repo. Such a submod must not ship in a release.
+
+- **Wwise IDs can be calculated before the bank exists:** FNV-1 (32 bit) of the lowercase event or bank name. Checked against `Play_karim_7026600` (3492417910) and the bank `Natoncy_Orient_Karim` (1403272298). Al-Zahir's story bank `Natoncy_Orient_AlZahir_Story` (726260641) is registered this way and still has to be built.

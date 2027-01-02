@@ -1,0 +1,75 @@
+<ModOps>
+
+    <!-- "The Sealed Register": runs next to the main line 1404000797, see .misc_data/storyboard.md -->
+    <ModOp Type="addNextSibling" GUID="116954">
+        <Asset>
+            <Template>QuestLine</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404005271</GUID>
+                    <Name>OrientQuests_Questline_SealedRegister</Name>
+                    <IconFilename>data/ui/2kimages/main/profiles/3rd_party_08.png</IconFilename>
+                </Standard>
+                <QuestLine>
+                    <QuestLineQuests>
+                        <Item>
+                            <Asset>1404005272</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1404005273</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1404005274</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1404005275</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1404005276</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1404005324</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1404005325</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1404005326</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1404005327</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1404005328</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1404005329</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1404005330</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1404005331</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1404005332</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1404005333</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1404005334</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1404005335</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1404005336</Asset>
+                        </Item>
+                    </QuestLineQuests>
+                </QuestLine>
+            </Values>
+        </Asset>
+    </ModOp>
+
+</ModOps>

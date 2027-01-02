@@ -39,6 +39,61 @@ Accepted as is, not bugs:
 - Q09 and Q11 count only the foundation-stage GUID.
 - Unique types per island: the Bedouin Camp is `UniqueType Hacienda` and the Research Outpost is now `CoalHarbor`, both with scope Area. Earlier both were Hacienda and excluded each other on one island; that was accepted too.
 
+## Side story "The Sealed Register" (1404005271)
+
+Runs next to the main line in its own pool 1404005270. Plot: `.misc_data/storyboard.md`. Built so far: prologue and act 1. Untested in game. English and German only.
+
+| Scene | GUID | Starts after | Objective |
+|---|---|---|---|
+| 1 | 1404005272 | Q01 | talk to Al-Zahir IX (decision) |
+| 2 | 1404005273 | Q03 + scene 1 | select three stones 1404005280-5282, spawned around a noria |
+| 3a | 1404005274 | scene 2 | 10 t dates to Madame Kahina's Harbour |
+| 3b | 1404005275 | scene 3a | talk to Karim (decision) |
+| 4 | 1404005276 | Q04 + scene 3b | select three Nomad groups 1404005283-5285, spawned near Nomad houses |
+
+- Tips are `TutorialQuest` speech bubbles in their own pool 1404005277: 1404005278 at the first noria, 1404005279 at Kahina's harbour while scene 3a is active.
+- **Do not let the player click houses for spoken lines.** While the menu of a house is open and its resident has the same profile as the notification, the portrait in the menu speaks the line and the text of the notification never shows. Seen in game in scene 4, cause inferred. Spawned quest objects avoid it.
+- **Check that a requested good is unlocked at that stage.** Hookahs need 1500 Envoys, so scene 3 asks for dates.
+- **Quest givers:** Al-Zahir (profile 137928) for scenes 1, 2 and the noria tip, Karim (1404008202) for 3a and 3b, the Nomads (1404000018) for scene 4, Madame Kahina (78) for the delivery tip and Q01-Q15. The goods of 3a still go to Kahina's harbour. Not tested in game.
+- **Al-Zahir's profile replaces vanilla 137928 (Yaosca) in place** (`profiles/assets_al_zahir_orient.xml`, participant `GGJ_Yaosca`). Her profile is created in every game, so a second one with the same participant would collide, and removing it would break the references of scenario 1. That scenario is not properly playable with the mod. His voice assets are ready, but the bank is not built yet: see `.misc_data/story_voicelines.md`.
+- Vanilla starter messages practically always carry a voiced subtitle, so unvoiced scenes suppress them. Scene 4 uses existing Nomad voices, Karim and the Envoys use their existing banks too.
+
+## Headline and background in the quest tracker
+
+File: `story/assets_orient_quest_category.xml`. Headline and background confirmed in game.
+
+- **The headline follows the category slot:** `Quest/QuestCategory` is mapped to a slot in 500060 (tracker) and 500919 (quest book). It shows "Wadi Al Zahir", because region 1404000006 has a TextOverride.
+- **The background follows the quest type itself, not the slot.** The images `data/ui/2kimages/main/assets/bg_questtracker_*` and `btn_quest_card_*` are named in the UI layouts `data/ui/studio/generated/14743bbb-...` and `43dd2578-...`. Mapping an unused type such as `DLC12Quest` to a slot with a picture gives the headline but no picture (seen in game).
+- In both layouts one switch node picks the image: guid `16e14cdd-0d1a-4421-bf06-c7b7e8ed1265`, then 8 cases, each a 4-byte hash of a UI quest type. The exe has its own UI list (`Passage`, `LandOfLions`, `GGJ`, `SeasonsOfSilver`, `DLC12Quest`, ...), and `DLC12Quest` has no image in the layout. Adding a case and an image for it would avoid touching the scenario. Not tried.
+- **Do not add a type name of our own.** Tried with `OrientQuest` added to `datasets.xml` and used in one quest: the game crashed. The log has no error that names the cause, but the type names are also fixed in the exe.
+- **Orient quests: set `QuestCategory` to `GGJQuest`.** The mod replaces its two images, cut from `bg_monument_grand_mosque.png`.
+- **The tracker lays a fixed colour per quest type over the image.** `Headline_gradient_1side` in layout `14743bbb-...` covers it with 45 % on the left 40 % of the width, fading to about 8 % at the right edge. The panel under a transparent image is about (239, 215, 182). The colours are in the third table of `16e14cdd-...` as RGB bytes: GGJ `69 a6 2b` (green), LandOfLions `fd a1 5d` (orange). Measured in game: `shown = 0.55 * image + 0.45 * colour`. All colours: `.misc_data/tools/ui_layout_tables`.
+- **So `bg_questtracker_ggj` is corrected in advance and looks pink-red in the file.** Do not "repair" it. Per pixel: `image = (wanted - o * colour) / (1 - o)`, with `o` the strength at that spot. Red can reach at most 187 on the left. A brighter result needs another colour in the layout file (not tried). The method is confirmed in game. Keep one hue over the whole width: green plants in the art looked like a mistake next to the corrected left side.
+- `btn_quest_card_ggj` is not corrected: in layout `43dd2578-...` the gradient comes before the card, so it should lie under it. Not confirmed in game.
+- **Two more images belong to a quest, both plain paths in the quest asset:** `QuestBookBackground` (1920x1080, quest book page) and `DecisionBG` (1340x764, decision dialog, transparent outline). The side story uses `bg_quest_orient.png` and `bg_decision_quest_orient.png`: vanilla paper in the middle, own art at the edges. Untested in game. Q01-Q15 use `bg_quest_orient.png` too. Most resident decisions still use the Enbesa lion.
+- `GGJQuest` belongs to the scenario Eden Burning. 91 of its 94 quests never show in the tracker. The three visible ones (137955, 137977, 139804) move to `HappyEventQuest`, which no vanilla quest uses. They only lose their background.
+- `TutorialQuest` and `RandomQuest` show under "The World (Optional)". Q01-Q15 and the random quests still do.
+
+## Decisions that remember an answer
+
+Used by "The Sealed Register": scenes 5 and 7b set a flag, the third answer of scene 15 needs both. **The pattern is confirmed in game** with a separate test, which has been removed. The scenes themselves are untested.
+
+- The flag is a `FeatureUnlock` (`story/quests/assets__orient_story_flags.xml`). The answer sets it with `ActionUnlockAsset`, a later answer checks it with `UnlockRequirements`. Vanilla models: 137123, 137107, 137125. Two requirements on one answer also exist in vanilla.
+- **The flag needs `AutoRegisterTrigger` 0.** The template default is 1 with an always-true trigger, so without it the flag would unlock itself.
+
+## The Sealed Register, acts 2 to 4
+
+Untested in game.
+
+- **Epilogues stay out of the quest line.** They have no precondition, so the pool would start them at once. Only `ActionStartQuest` at the answers of scene 15 starts them.
+- **Monuments change their GUID with every stage** (lighthouse 1404004800 to 1404007002, Grand Mosque 1404000323 to 1404000327). Scene 7a therefore spawns its stone at the player's harbour (`SpawnContext` `PlayerKontor`), and scene 10 has one spawn action per stage.
+- **Scene 12 counts relative to the quest start:** `AtMost` -1 with `RelativeToQuestStart` 1 means one noria fewer than before, so it fits any settlement size. Vanilla model: 110729.
+- Q09, Q11 and Q15 already count as done when the building is placed. Scene 14 therefore asks for three palace quarters, not for the palace.
+- **A `DecisionObjective` needs its own `QuestTrackerIcon`,** otherwise the tracker shows a grey square. Vanilla mostly uses `icon_proposals_negotiate.png`. Most other objective types find their icon themselves.
+- Decision dialogs have no voice: in vanilla `DecisionFluffText` always points to a silent `Text`. Voices sit in `StarterMessage`, `SuccessMessage` or `ObjectiveSuccessMessage`.
+- The endings give permanent buffs with `ActionBuff` without a timeout (`assets__orient_story_s16_buffs.xml`).
+- The Grand Vizier has no profile. Scene 13 uses the Envoys as giver, and his portrait is 1404005354, an own asset in the main mod (`profiles/assets_grand_vizier_portrait.xml`).
+
 ## Resident quests (`quests/envoys`, `quests/nomads`)
 
 37 quests, first copied from Enbesa's elder and shepherd quests, then rewritten. Console commands and chain prerequisites: `.misc_data/Quest console commands.md`. All texts for review: `.misc_data/Quest stories (EN-DE).md` (generated).

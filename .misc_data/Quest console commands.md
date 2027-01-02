@@ -18,6 +18,46 @@ fail to find its objects.
 
 ---
 
+## The Sealed Register (side story)
+
+In the Orient session. The console skips the preconditions, so scene 2 needs a noria first.
+```
+ts.Quests.StartQuestForCurrentPlayerNet(1404005272)   # 1 The Scraped Name
+ts.Quests.StartQuestForCurrentPlayerNet(1404005273)   # 2 The Dry Shaft (needs a noria)
+ts.Quests.StartQuestForCurrentPlayerNet(1404005274)   # 3a A Guest's Gift (10t dates to Kahina's harbour)
+ts.Quests.StartQuestForCurrentPlayerNet(1404005275)   # 3b Coffee with Karim
+ts.Quests.StartQuestForCurrentPlayerNet(1404005276)   # 4 The Old Ones Are Silent (needs Nomad houses)
+ts.Quests.StartQuestForCurrentPlayerNet(1404005324)   # 5 The Surveyor (answer 1 sets flag A)
+ts.Quests.StartQuestForCurrentPlayerNet(1404005325)   # 6 One Year Short (needs a Consulate)
+ts.Quests.StartQuestForCurrentPlayerNet(1404005326)   # 7a Rock That Is Not Rock (photo at your harbour)
+ts.Quests.StartQuestForCurrentPlayerNet(1404005327)   # 7b Origin Unknown (answer 1 sets flag B)
+ts.Quests.StartQuestForCurrentPlayerNet(1404005328)   # 8 The First Steamer (20t dates + 20t pomegranate juice to Karim's Caravanserai)
+ts.Quests.StartQuestForCurrentPlayerNet(1404005329)   # 9 Quarantine (needs Envoy houses, hospital)
+ts.Quests.StartQuestForCurrentPlayerNet(1404005330)   # 10 The Floor Plan (needs the Grand Mosque, any stage)
+ts.Quests.StartQuestForCurrentPlayerNet(1404005331)   # 11a The Page
+ts.Quests.StartQuestForCurrentPlayerNet(1404005332)   # 11b Four Hundred Years (needs a Research Outpost)
+ts.Quests.StartQuestForCurrentPlayerNet(1404005333)   # 12 The Well Runs Dry (needs a noria)
+ts.Quests.StartQuestForCurrentPlayerNet(1404005334)   # 13 The Telegram
+ts.Quests.StartQuestForCurrentPlayerNet(1404005335)   # 14 The Palace on Credit (needs the Sultan's Palace)
+ts.Quests.StartQuestForCurrentPlayerNet(1404005336)   # 15 The Audience (answer 3 needs flags A and B)
+ts.Quests.StartQuestForCurrentPlayerNet(1404005337)   # 16 epilogue: register opened
+ts.Quests.StartQuestForCurrentPlayerNet(1404005338)   # 16 epilogue: register sealed
+ts.Quests.StartQuestForCurrentPlayerNet(1404005339)   # 16 epilogue: the Grand Vizier opens it
+ts.Quests.StartQuestForCurrentPlayerNet(1404005278)   # tip: noria
+ts.Quests.StartQuestForCurrentPlayerNet(1404005279)   # tip: delivery by ship
+```
+
+Flags for the third ending:
+```
+ts.Unlock.GetIsUnlocked(1404005322)   # flag A: Nomads in the land register
+ts.Unlock.GetIsUnlocked(1404005323)   # flag B: finds stay
+ts.Unlock.SetRelockNet(1404005322)    # reset a flag
+```
+
+The epilogues add permanent buffs. Starting more than one stacks their effects, so test them on a copy of the save.
+
+---
+
 ## Envoy quests (giver 1404000019 — Envoy resident)
 
 ### Honoured Guests (Envoy Nureddin Efendi)

@@ -1,0 +1,178 @@
+<ModOps>
+
+    <!-- Governor Al-Zahir IX, quest giver of the story. He takes over the participant GGJ_Yaosca, whose vanilla profile
+         137928 (Yaosca, scenario 1 "Eden Burning") is created in every game. So her profile is replaced in place instead
+         of adding a second one for the same participant, and the references of the scenario stay valid.
+         Scenario 1 is not properly playable with the mod. -->
+    <ModOp Type="replace" GUID="137928" Path="/Template">
+        <Template>Profile_Virtual_NeverOwnsObjects</Template>
+    </ModOp>
+
+    <ModOp Type="replace" GUID="137928" Path="/Values">
+            <Values>
+                <Standard>
+                    <GUID>137928</GUID>
+                    <Name>Al_Zahir (Governor Orient, replaces Yaosca)</Name>
+                    <IconFilename>data/ui/2kimages/main/profiles/portrait_al_zahir_orient.png</IconFilename>
+                </Standard>
+                <Text>
+                    <TextOverride>1404009611</TextOverride>
+                </Text>
+                <Profile>
+                    <ProfilePicture>data/ui/2kimages/main/profiles/portrait_al_zahir_orient.png</ProfilePicture>
+                    <Portrait>1404004601</Portrait>
+                    <CompanyIcon>1404008209</CompanyIcon>
+                    <ParticipantID>GGJ_Yaosca</ParticipantID>
+                    <NotificationBackground>data/ui/2kimages/main/assets/character_bg/bgr_character_07.png</NotificationBackground>
+                    <DefaultColor>Color8</DefaultColor>
+                </Profile>
+                <ParticipantMessages>
+                    <MessageTriggers>
+                        <QuestInvitation>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </QuestInvitation>
+                        <QuestStarted>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </QuestStarted>
+                        <QuestSuccessful>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </QuestSuccessful>
+                        <QuestFailed>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </QuestFailed>
+                        <QuestAborted>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </QuestAborted>
+                        <QuestEscortShipSelected>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </QuestEscortShipSelected>
+                        <SettlementRightsClaimIsland>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </SettlementRightsClaimIsland>
+                        <SettlementRightsSeizeIsland>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </SettlementRightsSeizeIsland>
+                    </MessageTriggers>
+                </ParticipantMessages>
+                <Object>
+                    <DefaultParticipant>GGJ_Yaosca</DefaultParticipant>
+                </Object>
+                <ParticipantMessageObject />
+                <Interaction />
+                <Locked />
+            </Values>
+    </ModOp>
+
+</ModOps>

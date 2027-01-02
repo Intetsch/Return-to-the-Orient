@@ -22,7 +22,7 @@ The Orient's intro movie and camera sequences, and `shared_mod_worldmap`. Genera
 
 - **Convention: the movie plays only in regular games, not in creative mode.** `MovieFinished` never fires there, so 1404005232 repeats the actions (without the movie and the title). **Keep the two action lists in step.** The creative branch was untested in game when written.
 - Voice lines start at 190 / 8500 / 13200 / 22500 ms (the third was moved from 12766 because the English second line lasts 4.61 s). Chain: AudioText 1404009605-608 -> Audio 1404009601-604 -> bank 1404009600. They are Al Zahir's Anno 1404 lines 8100050, 8100051, 8101401 and 206473.
-- Portrait **1404009610**: a full Portrait asset in the main mod, because the shared portrait submods load after it. It has its own `data/graphics/portraits/1404/al_zahir_intro/al_zahir_intro.cfg/.ifo`; meshes, animations and textures are the shared `al_zahir` files. MODEL transforms and bounds are shifted x +1.6 (right) and y -1.2 (down).
+- Portrait **1404009610**: a full Portrait asset in the main mod, because the shared portrait submods load after it. It has its own `data/graphics/portraits/1404/al_zahir_intro/al_zahir_intro.cfg/.ifo`; meshes, animations and textures are the shared `al_zahir` files. MODEL transforms and bounds are shifted x +1.6 (right) and y -1.2 (down). **Only for the movie:** in notifications and decision dialogs that shift cuts him off. Use the unshifted 1404004601 of the shared portrait there.
 - Its name is an own Text, **1404009611**, "Governor Al-Zahir the 12th" (13 languages).
 - Subtitles and portrait were confirmed visible in game.
 

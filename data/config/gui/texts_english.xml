@@ -8002,71 +8002,6 @@
       <Text>Region: Wadi Al Zahir</Text>
     </Text>
     <Text>
-      <GUID>1404005251</GUID>
-      <!-- A7_QuestDecision | Orient_TechTest_1_SetFlag | Tech Test 1: Set the Flag -->
-      <Text>Tech Test 1: Set the Flag</Text>
-    </Text>
-    <Text>
-      <GUID>1404005252</GUID>
-      <!-- A7_QuestDecision | Orient_TechTest_2_CheckFlag | Tech Test 2: Check the Flag -->
-      <Text>Tech Test 2: Check the Flag</Text>
-    </Text>
-    <Text>
-      <GUID>1404005253</GUID>
-      <!-- Text | Orient_TechTest_1_Story | Technical test, not part of the story. Answer 1 sets the flag, answer 2 does not. -->
-      <Text>Technical test, not part of the story. Answer 1 sets the flag, answer 2 does not.</Text>
-    </Text>
-    <Text>
-      <GUID>1404005254</GUID>
-      <!-- Text | Orient_TechTest_1_Fluff | Should the flag be set? -->
-      <Text>Should the flag be set?</Text>
-    </Text>
-    <Text>
-      <GUID>1404005255</GUID>
-      <!-- Text | Orient_TechTest_1_Answer1 | Answer 1: Set the flag. -->
-      <Text>Answer 1: Set the flag.</Text>
-    </Text>
-    <Text>
-      <GUID>1404005256</GUID>
-      <!-- Text | Orient_TechTest_1_Answer2 | Answer 2: Do not set the flag. -->
-      <Text>Answer 2: Do not set the flag.</Text>
-    </Text>
-    <Text>
-      <GUID>1404005257</GUID>
-      <!-- Text | Orient_TechTest_1_Objective | Choose an answer (test 1) -->
-      <Text>Choose an answer (test 1)</Text>
-    </Text>
-    <Text>
-      <GUID>1404005258</GUID>
-      <!-- Text | Orient_TechTest_2_Story | Technical test, not part of the story. Answer 1 is only available if the flag was set in test 1. Answer 2 is always available. -->
-      <Text>Technical test, not part of the story. Answer 1 is only available if the flag was set in test 1. Answer 2 is always available.</Text>
-    </Text>
-    <Text>
-      <GUID>1404005259</GUID>
-      <!-- Text | Orient_TechTest_2_Fluff | Is the flag set? -->
-      <Text>Is the flag set?</Text>
-    </Text>
-    <Text>
-      <GUID>1404005260</GUID>
-      <!-- Text | Orient_TechTest_2_Answer1 | Answer 1: Only with the flag. -->
-      <Text>Answer 1: Only with the flag.</Text>
-    </Text>
-    <Text>
-      <GUID>1404005261</GUID>
-      <!-- Text | Orient_TechTest_2_Answer2 | Answer 2: Always available. -->
-      <Text>Answer 2: Always available.</Text>
-    </Text>
-    <Text>
-      <GUID>1404005262</GUID>
-      <!-- Text | Orient_TechTest_2_Objective | Choose an answer (test 2) -->
-      <Text>Choose an answer (test 2)</Text>
-    </Text>
-    <Text>
-      <GUID>1404005263</GUID>
-      <!-- Text | Orient_TechTest_2_LockedHint | The flag is not set. Choose answer 1 in tech test 1 first. -->
-      <Text>The flag is not set. Choose answer 1 in tech test 1 first.</Text>
-    </Text>
-    <Text>
       <GUID>1404005272</GUID>
       <!-- A7_QuestDecision | Orient_Story_S01_Map | The Scraped Name -->
       <Text>The Scraped Name</Text>
@@ -8107,6 +8042,21 @@
       <Text>Inscribed Stone</Text>
     </Text>
     <Text>
+      <GUID>1404005283</GUID>
+      <!-- QuestObject | Orient_Story_S04_Nomads1 | Nomad with Goats -->
+      <Text>Nomad with Goats</Text>
+    </Text>
+    <Text>
+      <GUID>1404005284</GUID>
+      <!-- QuestObject | Orient_Story_S04_Nomads2 | Nomad with Sheep -->
+      <Text>Nomad with Sheep</Text>
+    </Text>
+    <Text>
+      <GUID>1404005285</GUID>
+      <!-- QuestObject | Orient_Story_S04_Nomads3 | Group of Nomads -->
+      <Text>Group of Nomads</Text>
+    </Text>
+    <Text>
       <GUID>1404005290</GUID>
       <!-- Text | Orient_Story_S01_Story | &lt;b&gt;Governor Al-Zahir IX has asked for you, and for you alone.&lt;/b&gt; On his table lies the map the Sultan sent with your charter. The coast is drawn with great care, and so are the wells. Only in one place has the paper been scraped thin. -->
       <Text>&lt;b&gt;Governor Al-Zahir IX has asked for you, and for you alone.&lt;/b&gt; On his table lies the map the Sultan sent with your charter. The coast is drawn with great care, and so are the wells. Only in one place has the paper been scraped thin.</Text>
@@ -8118,8 +8068,8 @@
     </Text>
     <Text>
       <GUID>1404005292</GUID>
-      <!-- Text | Orient_Story_S01_Map | I have been left a title, my friend. What it is for is written nowhere.&lt;br/&gt;My family has governed Wadi Al Zahir for nine generations, and in all that time there was nothing here to govern. Now the Sultan sends you, and with you this map. Hold it up to the light. There, in the middle of the valley. Do you see it? -->
-      <Text>I have been left a title, my friend. What it is for is written nowhere.&lt;br/&gt;My family has governed Wadi Al Zahir for nine generations, and in all that time there was nothing here to govern. Now the Sultan sends you, and with you this map. Hold it up to the light. There, in the middle of the valley. Do you see it?</Text>
+      <!-- Text | Orient_Story_S01_Map | Learn much from one another, I said when you arrived. Let us begin with what I do not know myself.&lt;br/&gt;I have been left a title, my friend. What it is for is written nowhere.&lt;br/&gt;My family has governed Wadi Al Zahir for nine generations, and in all that time there was nothing here to govern. Now the Sultan sends you, and with you this map. Hold it up to the light. There, in the middle of the valley. Do you see it? -->
+      <Text>Learn much from one another, I said when you arrived. Let us begin with what I do not know myself.&lt;br/&gt;I have been left a title, my friend. What it is for is written nowhere.&lt;br/&gt;My family has governed Wadi Al Zahir for nine generations, and in all that time there was nothing here to govern. Now the Sultan sends you, and with you this map. Hold it up to the light. There, in the middle of the valley. Do you see it?</Text>
     </Text>
     <Text>
       <GUID>1404005293</GUID>
@@ -8218,18 +8168,18 @@
     </Text>
     <Text>
       <GUID>1404005312</GUID>
-      <!-- Text | Orient_Story_S04_Story | &lt;b&gt;A tent full of voices falls silent the moment you ask about the city.&lt;/b&gt; The old ones study their tea, and the children are sent outside. Not here, someone murmurs, not in front of everyone. Perhaps the Nomads will say more in their own homes. -->
-      <Text>&lt;b&gt;A tent full of voices falls silent the moment you ask about the city.&lt;/b&gt; The old ones study their tea, and the children are sent outside. Not here, someone murmurs, not in front of everyone. Perhaps the Nomads will say more in their own homes.</Text>
+      <!-- Text | Orient_Story_S04_Story | &lt;b&gt;A tent full of voices falls silent the moment you ask about the city.&lt;/b&gt; The old ones study their tea, and the children are sent outside. Not here, someone murmurs, not in front of everyone. Outside, among the animals, they will say more. -->
+      <Text>&lt;b&gt;A tent full of voices falls silent the moment you ask about the city.&lt;/b&gt; The old ones study their tea, and the children are sent outside. Not here, someone murmurs, not in front of everyone. Outside, among the animals, they will say more.</Text>
     </Text>
     <Text>
       <GUID>1404005313</GUID>
-      <!-- Text | Orient_Story_S04_Objective | Visit Nomad houses and ask about the city -->
-      <Text>Visit Nomad houses and ask about the city</Text>
+      <!-- Text | Orient_Story_S04_Objective | Talk to the Nomads near their tents -->
+      <Text>Talk to the Nomads near their tents</Text>
     </Text>
     <Text>
       <GUID>1404005314</GUID>
-      <!-- Text | Orient_Story_S04_Hint | Click three different Nomad houses in Wadi Al Zahir. -->
-      <Text>Click three different Nomad houses in Wadi Al Zahir.</Text>
+      <!-- Text | Orient_Story_S04_Hint | Click the three highlighted groups near the Nomad tents in Wadi Al Zahir. -->
+      <Text>Click the three highlighted groups near the Nomad tents in Wadi Al Zahir.</Text>
     </Text>
     <Text>
       <GUID>1404005315</GUID>
@@ -8265,6 +8215,826 @@
       <GUID>1404005321</GUID>
       <!-- Text | Orient_Story_Tip_Delivery | &lt;b&gt;Deliveries by ship&lt;/b&gt;&lt;br/&gt;Load the requested goods at your harbour and send the ship here. The cargo is handed over when it arrives. -->
       <Text>&lt;b&gt;Deliveries by ship&lt;/b&gt;&lt;br/&gt;Load the requested goods at your harbour and send the ship here. The cargo is handed over when it arrives.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005324</GUID>
+      <!-- Quest | Orient_Story_S05_Surveyor | The Surveyor -->
+      <Text>The Surveyor</Text>
+    </Text>
+    <Text>
+      <GUID>1404005325</GUID>
+      <!-- Quest | Orient_Story_S06_Archive | One Year Short -->
+      <Text>One Year Short</Text>
+    </Text>
+    <Text>
+      <GUID>1404005326</GUID>
+      <!-- Quest | Orient_Story_S07a_Bedrock | Rock That Is Not Rock -->
+      <Text>Rock That Is Not Rock</Text>
+    </Text>
+    <Text>
+      <GUID>1404005327</GUID>
+      <!-- Quest | Orient_Story_S07b_Finds | Origin Unknown -->
+      <Text>Origin Unknown</Text>
+    </Text>
+    <Text>
+      <GUID>1404005328</GUID>
+      <!-- Quest | Orient_Story_S08_Steamer | The First Steamer -->
+      <Text>The First Steamer</Text>
+    </Text>
+    <Text>
+      <GUID>1404005329</GUID>
+      <!-- Quest | Orient_Story_S09_Quarantine | Quarantine -->
+      <Text>Quarantine</Text>
+    </Text>
+    <Text>
+      <GUID>1404005330</GUID>
+      <!-- Quest | Orient_Story_S10_FloorPlan | The Floor Plan -->
+      <Text>The Floor Plan</Text>
+    </Text>
+    <Text>
+      <GUID>1404005331</GUID>
+      <!-- Quest | Orient_Story_S11a_Page | The Page -->
+      <Text>The Page</Text>
+    </Text>
+    <Text>
+      <GUID>1404005332</GUID>
+      <!-- Quest | Orient_Story_S11b_Truth | Four Hundred Years -->
+      <Text>Four Hundred Years</Text>
+    </Text>
+    <Text>
+      <GUID>1404005333</GUID>
+      <!-- Quest | Orient_Story_S12_DryWell | The Well Runs Dry -->
+      <Text>The Well Runs Dry</Text>
+    </Text>
+    <Text>
+      <GUID>1404005334</GUID>
+      <!-- Quest | Orient_Story_S13_Telegram | The Telegram -->
+      <Text>The Telegram</Text>
+    </Text>
+    <Text>
+      <GUID>1404005335</GUID>
+      <!-- Quest | Orient_Story_S14_Palace | The Palace on Credit -->
+      <Text>The Palace on Credit</Text>
+    </Text>
+    <Text>
+      <GUID>1404005336</GUID>
+      <!-- Quest | Orient_Story_S15_Audience | The Audience -->
+      <Text>The Audience</Text>
+    </Text>
+    <Text>
+      <GUID>1404005337</GUID>
+      <!-- Quest | Orient_Story_S16_Open | The Name on the Map -->
+      <Text>The Name on the Map</Text>
+    </Text>
+    <Text>
+      <GUID>1404005338</GUID>
+      <!-- Quest | Orient_Story_S16_Seal | Water in the Sand -->
+      <Text>Water in the Sand</Text>
+    </Text>
+    <Text>
+      <GUID>1404005339</GUID>
+      <!-- Quest | Orient_Story_S16_Vizier | The Broken Seal -->
+      <Text>The Broken Seal</Text>
+    </Text>
+    <Text>
+      <GUID>1404005340</GUID>
+      <!-- QuestObject | Orient_Story_S06_Crate1 | Crate of Archive Volumes -->
+      <Text>Crate of Archive Volumes</Text>
+    </Text>
+    <Text>
+      <GUID>1404005341</GUID>
+      <!-- QuestObject | Orient_Story_S06_Crate2 | Crate of Archive Volumes -->
+      <Text>Crate of Archive Volumes</Text>
+    </Text>
+    <Text>
+      <GUID>1404005342</GUID>
+      <!-- QuestObject | Orient_Story_S06_Crate3 | Crate of Archive Volumes -->
+      <Text>Crate of Archive Volumes</Text>
+    </Text>
+    <Text>
+      <GUID>1404005343</GUID>
+      <!-- QuestObject | Orient_Story_S07_Block | Hewn Stone -->
+      <Text>Hewn Stone</Text>
+    </Text>
+    <Text>
+      <GUID>1404005344</GUID>
+      <!-- QuestObject | Orient_Story_S10_Masonry | Old Masonry -->
+      <Text>Old Masonry</Text>
+    </Text>
+    <Text>
+      <GUID>1404005345</GUID>
+      <!-- Buff | Orient_Story_End_Open_Nomads | The Nomads' Water -->
+      <Text>The Nomads' Water</Text>
+    </Text>
+    <Text>
+      <GUID>1404005346</GUID>
+      <!-- Buff | Orient_Story_End_Open_Fields | The Nomads' Water -->
+      <Text>The Nomads' Water</Text>
+    </Text>
+    <Text>
+      <GUID>1404005347</GUID>
+      <!-- Buff | Orient_Story_End_Open_Envoys | A Cool Court -->
+      <Text>A Cool Court</Text>
+    </Text>
+    <Text>
+      <GUID>1404005348</GUID>
+      <!-- Buff | Orient_Story_End_Seal_Consulate | Favour of the Court -->
+      <Text>Favour of the Court</Text>
+    </Text>
+    <Text>
+      <GUID>1404005349</GUID>
+      <!-- Buff | Orient_Story_End_Seal_Envoys | Favour of the Court -->
+      <Text>Favour of the Court</Text>
+    </Text>
+    <Text>
+      <GUID>1404005350</GUID>
+      <!-- Buff | Orient_Story_End_Seal_Nomads | The Burnt Page -->
+      <Text>The Burnt Page</Text>
+    </Text>
+    <Text>
+      <GUID>1404005351</GUID>
+      <!-- Buff | Orient_Story_End_Vizier_Nomads | The Old Number -->
+      <Text>The Old Number</Text>
+    </Text>
+    <Text>
+      <GUID>1404005352</GUID>
+      <!-- Buff | Orient_Story_End_Vizier_Fields | The Old Number -->
+      <Text>The Old Number</Text>
+    </Text>
+    <Text>
+      <GUID>1404005353</GUID>
+      <!-- Buff | Orient_Story_End_Vizier_Consulate | The Old Number -->
+      <Text>The Old Number</Text>
+    </Text>
+    <Text>
+      <GUID>1404005370</GUID>
+      <!-- AudioText | AudioText Play_alzahir_story_8101804 | I have important business to carry out. Could you lend me a hand? -->
+      <Text>I have important business to carry out. Could you lend me a hand?</Text>
+    </Text>
+    <Text>
+      <GUID>1404005371</GUID>
+      <!-- AudioText | AudioText Play_alzahir_story_8102002 | I am glad I entrusted this important matter to you! -->
+      <Text>I am glad I entrusted this important matter to you!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005372</GUID>
+      <!-- AudioText | AudioText Play_alzahir_story_8150286 | My people use these norias to make the desert fertile! -->
+      <Text>My people use these norias to make the desert fertile!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005373</GUID>
+      <!-- AudioText | AudioText Play_alzahir_story_8100000 | Astounding! -->
+      <Text>Astounding!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005374</GUID>
+      <!-- AudioText | AudioText Play_alzahir_story_8101553 | This edifice is starting to take shape... -->
+      <Text>This edifice is starting to take shape...</Text>
+    </Text>
+    <Text>
+      <GUID>1404005375</GUID>
+      <!-- AudioText | AudioText Play_alzahir_story_8106100 | The mosque construction work is progressing at a splendid rate! -->
+      <Text>The mosque construction work is progressing at a splendid rate!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005376</GUID>
+      <!-- AudioText | AudioText Play_alzahir_story_8151185 | The Nomads are moving out... They were obviously lacking something! -->
+      <Text>The Nomads are moving out... They were obviously lacking something!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005377</GUID>
+      <!-- AudioText | AudioText Play_alzahir_story_8101552 | Look! The building work is progressing! -->
+      <Text>Look! The building work is progressing!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005378</GUID>
+      <!-- AudioText | AudioText Play_alzahir_story_8101700 | His Eminence, the Sultan, has just arrived! -->
+      <Text>His Eminence, the Sultan, has just arrived!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005379</GUID>
+      <!-- AudioText | AudioText Play_alzahir_story_204115 | Dreadful events, I know, but we mustn't turn a blind eye to the truth. -->
+      <Text>Dreadful events, I know, but we mustn't turn a blind eye to the truth.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005380</GUID>
+      <!-- AudioText | AudioText Play_alzahir_story_8101951 | It seems I may have been rather hasty... -->
+      <Text>It seems I may have been rather hasty...</Text>
+    </Text>
+    <Text>
+      <GUID>1404005381</GUID>
+      <!-- AudioText | AudioText Play_alzahir_story_8102554 | If someone believes you to be a good person, do not prove them wrong. -->
+      <Text>If someone believes you to be a good person, do not prove them wrong.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005382</GUID>
+      <!-- AudioText | AudioText Play_alzahir_story_206538 | Use the noria's power to irrigate your fields... -->
+      <Text>Use the noria's power to irrigate your fields...</Text>
+    </Text>
+    <Text>
+      <GUID>1404005390</GUID>
+      <!-- Text | Orient_Story_Msg_alz_s | Governor Al-Zahir IX wishes to speak with you. -->
+      <Text>Governor Al-Zahir IX wishes to speak with you.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005391</GUID>
+      <!-- Text | Orient_Story_Msg_alz_e | Governor Al-Zahir IX has heard of your find. -->
+      <Text>Governor Al-Zahir IX has heard of your find.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005392</GUID>
+      <!-- Text | Orient_Story_Msg_alz_t | Governor Al-Zahir IX thanks you. -->
+      <Text>Governor Al-Zahir IX thanks you.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005393</GUID>
+      <!-- Text | Orient_Story_Msg_kar_s | Karim asks a favour of you. -->
+      <Text>Karim asks a favour of you.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005394</GUID>
+      <!-- Text | Orient_Story_Msg_kar_e | Karim thanks you. -->
+      <Text>Karim thanks you.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005395</GUID>
+      <!-- Text | Orient_Story_Msg_nom_s | The Nomads ask for your counsel. -->
+      <Text>The Nomads ask for your counsel.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005396</GUID>
+      <!-- Text | Orient_Story_Msg_ham_e | Hamza has something to tell you. -->
+      <Text>Hamza has something to tell you.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005397</GUID>
+      <!-- Text | Orient_Story_Msg_tar_s | Tariq Bey asks you to come to the Consulate. -->
+      <Text>Tariq Bey asks you to come to the Consulate.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005398</GUID>
+      <!-- Text | Orient_Story_Msg_tar_e | Tariq Bey has found an answer. -->
+      <Text>Tariq Bey has found an answer.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005399</GUID>
+      <!-- Text | Orient_Story_S05_Story | &lt;b&gt;There are pegs in the pasture where goats stood yesterday.&lt;/b&gt; Officials from the capital are surveying the land, calling out numbers across the sand. At the edge sits a Nomad boy named Hamza with his family, counting along. In the end, only one name will go into the land register. -->
+      <Text>&lt;b&gt;There are pegs in the pasture where goats stood yesterday.&lt;/b&gt; Officials from the capital are surveying the land, calling out numbers across the sand. At the edge sits a Nomad boy named Hamza with his family, counting along. In the end, only one name will go into the land register.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005400</GUID>
+      <!-- Text | Orient_Story_S05_Objective | Decide whose name goes into the land register -->
+      <Text>Decide whose name goes into the land register</Text>
+    </Text>
+    <Text>
+      <GUID>1404005401</GUID>
+      <!-- Text | Orient_Story_S05_Hamza | The man with the measuring chain says the land belongs to whoever is in the book. My father says the land belongs to whoever knows the well.&lt;br/&gt;Half the clan does not want to be in the book at all. If you are in it, they say, you pay taxes and the army takes your sons. But if you are not in it, you were never here. Is that right? -->
+      <Text>The man with the measuring chain says the land belongs to whoever is in the book. My father says the land belongs to whoever knows the well.&lt;br/&gt;Half the clan does not want to be in the book at all. If you are in it, they say, you pay taxes and the army takes your sons. But if you are not in it, you were never here. Is that right?</Text>
+    </Text>
+    <Text>
+      <GUID>1404005402</GUID>
+      <!-- Text | Orient_Story_S05_OptNomads | The pasture goes down in the Nomads' name. -->
+      <Text>The pasture goes down in the Nomads' name.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005403</GUID>
+      <!-- Text | Orient_Story_S05_OptPlayer | Put my name down. The lease will serve the settlement. (+50,000 coins) -->
+      <Text>Put my name down. The lease will serve the settlement. (+50,000 coins)</Text>
+    </Text>
+    <Text>
+      <GUID>1404005404</GUID>
+      <!-- Text | Orient_Story_S05_ReplyNomads | Then they will have to know how to write our name. The official asked how it is spelled, and none of us knew.&lt;br/&gt;I think I want to learn to read. -->
+      <Text>Then they will have to know how to write our name. The official asked how it is spelled, and none of us knew.&lt;br/&gt;I think I want to learn to read.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005405</GUID>
+      <!-- Text | Orient_Story_S05_ReplyPlayer | So now your name is there. The official says we may still keep the goats here. As long as you do not mind.&lt;br/&gt;I think I want to learn to read. -->
+      <Text>So now your name is there. The official says we may still keep the goats here. As long as you do not mind.&lt;br/&gt;I think I want to learn to read.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005406</GUID>
+      <!-- Text | Orient_Story_S05_End | That is a good start, Hamza. -->
+      <Text>That is a good start, Hamza.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005407</GUID>
+      <!-- AudioText | Orient_Story_S05_Start | Come quickly! They are measuring our pasture! -->
+      <Text>Come quickly! They are measuring our pasture!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005408</GUID>
+      <!-- Text | Orient_Story_S06_Story | &lt;b&gt;A light still burns in the Consulate long after everyone has gone to sleep.&lt;/b&gt; Tariq Bey sits among mountains of files, adding up the years. When the archive was moved from the capital, three crates of volumes never reached the shelf. They must still be standing somewhere near the Consulate. -->
+      <Text>&lt;b&gt;A light still burns in the Consulate long after everyone has gone to sleep.&lt;/b&gt; Tariq Bey sits among mountains of files, adding up the years. When the archive was moved from the capital, three crates of volumes never reached the shelf. They must still be standing somewhere near the Consulate.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005409</GUID>
+      <!-- Text | Orient_Story_S06_Objective | Find the crates near the Consulate -->
+      <Text>Find the crates near the Consulate</Text>
+    </Text>
+    <Text>
+      <GUID>1404005410</GUID>
+      <!-- Text | Orient_Story_S06_Hint | The three crates stand not far from one of your Consulates in Wadi Al Zahir. Click them to look through the volumes. -->
+      <Text>The three crates stand not far from one of your Consulates in Wadi Al Zahir. Click them to look through the volumes.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005411</GUID>
+      <!-- Text | Orient_Story_S06_Summary | Tariq Bey checks the volumes you found. -->
+      <Text>Tariq Bey checks the volumes you found.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005412</GUID>
+      <!-- AudioText | Orient_Story_S06_Start | I am not a brave man. I am simply unable to add up wrongly. -->
+      <Text>I am not a brave man. I am simply unable to add up wrongly.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005413</GUID>
+      <!-- AudioText | Orient_Story_S06_Crate1_Line | Tax rolls, harvests, water levels. Year after year, neatly kept. Just as I like it. -->
+      <Text>Tax rolls, harvests, water levels. Year after year, neatly kept. Just as I like it.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005414</GUID>
+      <!-- AudioText | Orient_Story_S06_Crate2_Line | Do you see the page numbers? Here the register skips a whole year. Nobody loses a year by accident. -->
+      <Text>Do you see the page numbers? Here the register skips a whole year. Nobody loses a year by accident.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005415</GUID>
+      <!-- AudioText | Orient_Story_S06_Crate3_Line | The seal on the empty folder is that of the Grand Vizier's office. Please tell no one that I said so aloud. -->
+      <Text>The seal on the empty folder is that of the Grand Vizier's office. Please tell no one that I said so aloud.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005416</GUID>
+      <!-- Text | Orient_Story_S07a_Story | &lt;b&gt;The rock beneath the lighthouse is not rock.&lt;/b&gt; Digging the foundations brought smooth masonry to light, wide enough for a quay. The workers have hauled a piece of it to your harbour. Record it before someone carries it off. -->
+      <Text>&lt;b&gt;The rock beneath the lighthouse is not rock.&lt;/b&gt; Digging the foundations brought smooth masonry to light, wide enough for a quay. The workers have hauled a piece of it to your harbour. Record it before someone carries it off.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005417</GUID>
+      <!-- Text | Orient_Story_S07a_Objective | Photograph the hewn stone at your harbour -->
+      <Text>Photograph the hewn stone at your harbour</Text>
+    </Text>
+    <Text>
+      <GUID>1404005418</GUID>
+      <!-- Text | Orient_Story_S07a_Hint | The stone stands on land, close to your harbour in Wadi Al Zahir. -->
+      <Text>The stone stands on land, close to your harbour in Wadi Al Zahir.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005419</GUID>
+      <!-- Text | Orient_Story_S07b_Story | &lt;b&gt;Your photograph has travelled faster than any ship.&lt;/b&gt; A museum in the Old World is offering a sum for the stones that made even Madame Kahina look twice. She delivers the offer in person. -->
+      <Text>&lt;b&gt;Your photograph has travelled faster than any ship.&lt;/b&gt; A museum in the Old World is offering a sum for the stones that made even Madame Kahina look twice. She delivers the offer in person.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005420</GUID>
+      <!-- Text | Orient_Story_S07b_Objective | Decide what becomes of the finds -->
+      <Text>Decide what becomes of the finds</Text>
+    </Text>
+    <Text>
+      <GUID>1404005421</GUID>
+      <!-- Text | Orient_Story_S07b_Kahina | A great harbour, here, long before mine! I confess, that stings a little.&lt;br/&gt;The gentlemen from the museum pay well, and they will put the stones in a fine, dry hall. Only the label will read: origin unknown. The choice is yours. -->
+      <Text>A great harbour, here, long before mine! I confess, that stings a little.&lt;br/&gt;The gentlemen from the museum pay well, and they will put the stones in a fine, dry hall. Only the label will read: origin unknown. The choice is yours.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005422</GUID>
+      <!-- Text | Orient_Story_S07b_OptStay | The stones stay here, where they were found. -->
+      <Text>The stones stay here, where they were found.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005423</GUID>
+      <!-- Text | Orient_Story_S07b_OptMuseum | The museum shall have them. (+100,000 coins) -->
+      <Text>The museum shall have them. (+100,000 coins)</Text>
+    </Text>
+    <Text>
+      <GUID>1404005424</GUID>
+      <!-- Text | Orient_Story_S07b_ReplyStay | In the Old World they will call you sentimental. I call you wise.&lt;br/&gt;Those who sell their stones must later believe whatever others write about them. -->
+      <Text>In the Old World they will call you sentimental. I call you wise.&lt;br/&gt;Those who sell their stones must later believe whatever others write about them.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005425</GUID>
+      <!-- Text | Orient_Story_S07b_ReplyMuseum | Then I shall have them loaded. Good business, without question.&lt;br/&gt;A pity only that there will soon be nothing left here to show what your lighthouse stands on. -->
+      <Text>Then I shall have them loaded. Good business, without question.&lt;br/&gt;A pity only that there will soon be nothing left here to show what your lighthouse stands on.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005426</GUID>
+      <!-- Text | Orient_Story_S07b_End | A city with a harbour. And nobody admits to having known it. -->
+      <Text>A city with a harbour. And nobody admits to having known it.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005427</GUID>
+      <!-- Text | Orient_Story_S08_Story | &lt;b&gt;A steamer loads in an hour what takes Karim's caravan a month.&lt;/b&gt; Since the beacon began to guide the ships, places have stood empty in the courtyard of the caravanserai. Karim asks for nothing, for that would be impolite. He merely mentions that his storerooms have been fuller. -->
+      <Text>&lt;b&gt;A steamer loads in an hour what takes Karim's caravan a month.&lt;/b&gt; Since the beacon began to guide the ships, places have stood empty in the courtyard of the caravanserai. Karim asks for nothing, for that would be impolite. He merely mentions that his storerooms have been fuller.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005428</GUID>
+      <!-- Text | Orient_Story_S08_Objective | Bring 20 t of dates and 20 t of pomegranate juice to Karim's Caravanserai -->
+      <Text>Bring 20 t of dates and 20 t of pomegranate juice to Karim's Caravanserai</Text>
+    </Text>
+    <Text>
+      <GUID>1404005429</GUID>
+      <!-- Text | Orient_Story_S08_Hint | Load both goods onto a ship and send it to Karim's Caravanserai in Wadi Al Zahir. -->
+      <Text>Load both goods onto a ship and send it to Karim's Caravanserai in Wadi Al Zahir.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005430</GUID>
+      <!-- Text | Orient_Story_S09_Story | &lt;b&gt;Yellow flags fly in the harbour, and the pilgrims wait outside the city.&lt;/b&gt; The first of the sick lie in the Envoys' houses. In the streets they say the strangers brought the disease. Tariq Bey has his doubts, for the numbers do not fit. -->
+      <Text>&lt;b&gt;Yellow flags fly in the harbour, and the pilgrims wait outside the city.&lt;/b&gt; The first of the sick lie in the Envoys' houses. In the streets they say the strangers brought the disease. Tariq Bey has his doubts, for the numbers do not fit.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005431</GUID>
+      <!-- Text | Orient_Story_S09_Objective1 | Run a hospital -->
+      <Text>Run a hospital</Text>
+    </Text>
+    <Text>
+      <GUID>1404005432</GUID>
+      <!-- Text | Orient_Story_S09_Objective2 | Contain the disease -->
+      <Text>Contain the disease</Text>
+    </Text>
+    <Text>
+      <GUID>1404005433</GUID>
+      <!-- Text | Orient_Story_S09_Hint | A hospital within reach of the houses sends helpers to the sick. The task ends once nobody in Wadi Al Zahir is ill any more. -->
+      <Text>A hospital within reach of the houses sends helpers to the sick. The task ends once nobody in Wadi Al Zahir is ill any more.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005434</GUID>
+      <!-- AudioText | Orient_Story_S09_Start | They blame the pilgrims. I would like to count first. -->
+      <Text>They blame the pilgrims. I would like to count first.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005435</GUID>
+      <!-- AudioText | Orient_Story_S09_Success | All the sick drank from the same well, and it is almost dry. The pilgrims never touched it. -->
+      <Text>All the sick drank from the same well, and it is almost dry. The pilgrims never touched it.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005436</GUID>
+      <!-- Text | Orient_Story_S10_Story | &lt;b&gt;The new walls of the Grand Mosque fit old ones exactly.&lt;/b&gt; When the master builders stretched their cords, a line of stone already lay beneath, matching to a hand's breadth. They say there is only one other mosque of its kind in all the Sultanate. Nobody ever adds where it stands.&lt;br/&gt;Tariq Bey, meanwhile, cannot forget the fever: everyone who fell ill drank from the same well, and it was almost dry. -->
+      <Text>&lt;b&gt;The new walls of the Grand Mosque fit old ones exactly.&lt;/b&gt; When the master builders stretched their cords, a line of stone already lay beneath, matching to a hand's breadth. They say there is only one other mosque of its kind in all the Sultanate. Nobody ever adds where it stands.&lt;br/&gt;Tariq Bey, meanwhile, cannot forget the fever: everyone who fell ill drank from the same well, and it was almost dry.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005437</GUID>
+      <!-- Text | Orient_Story_S10_Objective | Examine the old masonry near the Grand Mosque -->
+      <Text>Examine the old masonry near the Grand Mosque</Text>
+    </Text>
+    <Text>
+      <GUID>1404005438</GUID>
+      <!-- Text | Orient_Story_S10_Hint | The old masonry rises from the sand near the Grand Mosque. Click it. -->
+      <Text>The old masonry rises from the sand near the Grand Mosque. Click it.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005439</GUID>
+      <!-- Text | Orient_Story_S10_Summary | Tariq Bey compares the walls with the building records. -->
+      <Text>Tariq Bey compares the walls with the building records.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005440</GUID>
+      <!-- AudioText | Orient_Story_S10_Success | The only other mosque of its kind. I searched every record for it, and all the while we were standing on it. -->
+      <Text>The only other mosque of its kind. I searched every record for it, and all the while we were standing on it.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005441</GUID>
+      <!-- Text | Orient_Story_S11a_Story | &lt;b&gt;Karim lays a folded parchment on the table and does not let go of it for a long time.&lt;/b&gt; The coffee is growing cold, and that has never happened in his house. He has heard that you now have scholars who read without asking whom it serves. -->
+      <Text>&lt;b&gt;Karim lays a folded parchment on the table and does not let go of it for a long time.&lt;/b&gt; The coffee is growing cold, and that has never happened in his house. He has heard that you now have scholars who read without asking whom it serves.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005442</GUID>
+      <!-- Text | Orient_Story_S11a_Objective | Speak with Karim -->
+      <Text>Speak with Karim</Text>
+    </Text>
+    <Text>
+      <GUID>1404005443</GUID>
+      <!-- Text | Orient_Story_S11a_Karim | My father gave it to me, and his gave it to him. One page, sahib. The one page that is missing from no register, because nobody admits it ever existed.&lt;br/&gt;We have kept it and never read it. We were told: give it to the one who asks and wants nothing in return. You filled my storerooms and demanded nothing. That was most impolite of you. -->
+      <Text>My father gave it to me, and his gave it to him. One page, sahib. The one page that is missing from no register, because nobody admits it ever existed.&lt;br/&gt;We have kept it and never read it. We were told: give it to the one who asks and wants nothing in return. You filled my storerooms and demanded nothing. That was most impolite of you.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005444</GUID>
+      <!-- Text | Orient_Story_S11a_OptWhy | Why did you not tell me sooner? -->
+      <Text>Why did you not tell me sooner?</Text>
+    </Text>
+    <Text>
+      <GUID>1404005445</GUID>
+      <!-- Text | Orient_Story_S11a_OptPrice | What do you want for it? -->
+      <Text>What do you want for it?</Text>
+    </Text>
+    <Text>
+      <GUID>1404005446</GUID>
+      <!-- Text | Orient_Story_S11a_ReplyWhy | Because a trader must first know with whom he trades.&lt;br/&gt;Take it to the Research Outpost. And sahib, carry it yourself. It is lighter than it looks, and heavier than you will like. -->
+      <Text>Because a trader must first know with whom he trades.&lt;br/&gt;Take it to the Research Outpost. And sahib, carry it yourself. It is lighter than it looks, and heavier than you will like.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005447</GUID>
+      <!-- Text | Orient_Story_S11a_ReplyPrice | For the first time in my life: nothing. Do not spread it about, or you will ruin me.&lt;br/&gt;Take it to the Research Outpost. And carry it yourself, sahib. -->
+      <Text>For the first time in my life: nothing. Do not spread it about, or you will ruin me.&lt;br/&gt;Take it to the Research Outpost. And carry it yourself, sahib.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005448</GUID>
+      <!-- Text | Orient_Story_S11a_End | I will take it straight there. -->
+      <Text>I will take it straight there.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005449</GUID>
+      <!-- Text | Orient_Story_S11b_Story | &lt;b&gt;The page from Karim's hands is four hundred years old and weighs next to nothing.&lt;/b&gt; Tariq Bey is waiting at the Research Outpost. He has come over from the Consulate specially, with clean gloves and little sleep. -->
+      <Text>&lt;b&gt;The page from Karim's hands is four hundred years old and weighs next to nothing.&lt;/b&gt; Tariq Bey is waiting at the Research Outpost. He has come over from the Consulate specially, with clean gloves and little sleep.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005450</GUID>
+      <!-- Text | Orient_Story_S11b_Objective1 | Take the page to the Research Outpost -->
+      <Text>Take the page to the Research Outpost</Text>
+    </Text>
+    <Text>
+      <GUID>1404005451</GUID>
+      <!-- Text | Orient_Story_S11b_Objective2 | Hear what the page says -->
+      <Text>Hear what the page says</Text>
+    </Text>
+    <Text>
+      <GUID>1404005452</GUID>
+      <!-- Text | Orient_Story_S11b_Hint | Click your Research Outpost in Wadi Al Zahir. -->
+      <Text>Click your Research Outpost in Wadi Al Zahir.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005453</GUID>
+      <!-- Text | Orient_Story_S11b_Page | Here is a city. Here is its vizier, Al Zahir, and here is his number: so many norias the valley can bear. He assigned the wells to the Nomads, with seal and witnesses.&lt;br/&gt;Beneath it, in different ink, is the court's reply. More harvest. Every year, more harvest. -->
+      <Text>Here is a city. Here is its vizier, Al Zahir, and here is his number: so many norias the valley can bear. He assigned the wells to the Nomads, with seal and witnesses.&lt;br/&gt;Beneath it, in different ink, is the court's reply. More harvest. Every year, more harvest.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005454</GUID>
+      <!-- Text | Orient_Story_S11b_AskCity | And then the wells ran dry. -->
+      <Text>And then the wells ran dry.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005455</GUID>
+      <!-- Text | Orient_Story_S11b_AskWater | Whose water is it today? -->
+      <Text>Whose water is it today?</Text>
+    </Text>
+    <Text>
+      <GUID>1404005456</GUID>
+      <!-- Text | Orient_Story_S11b_ReplyCity | Yes. The city died, and the court blamed the strangers. It closed the borders, scraped the name from the map and sealed the register.&lt;br/&gt;There is one more thing. The entry was never revoked. By law the water still belongs to the Nomads. And the Sultan gave it to you. -->
+      <Text>Yes. The city died, and the court blamed the strangers. It closed the borders, scraped the name from the map and sealed the register.&lt;br/&gt;There is one more thing. The entry was never revoked. By law the water still belongs to the Nomads. And the Sultan gave it to you.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005457</GUID>
+      <!-- Text | Orient_Story_S11b_ReplyWater | I had hoped you would not ask. The entry was never revoked. By law the water still belongs to the Nomads. And the Sultan gave it to you.&lt;br/&gt;The city died, the court blamed the strangers, closed the borders and sealed the register. Now three more people know. -->
+      <Text>I had hoped you would not ask. The entry was never revoked. By law the water still belongs to the Nomads. And the Sultan gave it to you.&lt;br/&gt;The city died, the court blamed the strangers, closed the borders and sealed the register. Now three more people know.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005458</GUID>
+      <!-- Text | Orient_Story_S11b_End | Keep the page safe, Tariq Bey. -->
+      <Text>Keep the page safe, Tariq Bey.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005459</GUID>
+      <!-- Text | Orient_Story_S12_Story | &lt;b&gt;A noria turns, but no water comes.&lt;/b&gt; The wheel creaks, and the buckets rise dry from the shaft. All around, the fields are thirsty, and the harvest has long been sold. The old court once stood exactly here, and it chose the harvest. -->
+      <Text>&lt;b&gt;A noria turns, but no water comes.&lt;/b&gt; The wheel creaks, and the buckets rise dry from the shaft. All around, the fields are thirsty, and the harvest has long been sold. The old court once stood exactly here, and it chose the harvest.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005460</GUID>
+      <!-- Text | Orient_Story_S12_Objective | Demolish one noria and make do with fewer norias for ten minutes -->
+      <Text>Demolish one noria and make do with fewer norias for ten minutes</Text>
+    </Text>
+    <Text>
+      <GUID>1404005461</GUID>
+      <!-- Text | Orient_Story_S12_Hint | What counts is the number of your norias in Wadi Al Zahir when this task began. If you build a new one in the meantime, the time starts over. Afterwards you may build again. -->
+      <Text>What counts is the number of your norias in Wadi Al Zahir when this task began. If you build a new one in the meantime, the time starts over. Afterwards you may build again.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005462</GUID>
+      <!-- AudioText | Orient_Story_S12_Success | The well is filling again. They taught me to read, in the capital. Now I read whose well it is. -->
+      <Text>The well is filling again. They taught me to read, in the capital. Now I read whose well it is.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005463</GUID>
+      <!-- Text | Orient_Story_S13_Story | &lt;b&gt;The telegram is four words long: I am coming. Alone.&lt;/b&gt; The next morning an old man in a red fez stands in your office, the dust of the journey still on his shoulders. He does not introduce himself. The Grand Vizier does not have to. -->
+      <Text>&lt;b&gt;The telegram is four words long: I am coming. Alone.&lt;/b&gt; The next morning an old man in a red fez stands in your office, the dust of the journey still on his shoulders. He does not introduce himself. The Grand Vizier does not have to.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005464</GUID>
+      <!-- Text | Orient_Story_S13_Objective | Hear the Grand Vizier out -->
+      <Text>Hear the Grand Vizier out</Text>
+    </Text>
+    <Text>
+      <GUID>1404005465</GUID>
+      <!-- Text | Orient_Story_S13_Vizier | You take me for a liar. For thirty years I have held together a realm that pays for every truth one by one.&lt;br/&gt;Yes, I know the register. Al Zahir bore this seal four hundred years before me. Every Grand Vizier since has inherited it, along with the request not to open the book. -->
+      <Text>You take me for a liar. For thirty years I have held together a realm that pays for every truth one by one.&lt;br/&gt;Yes, I know the register. Al Zahir bore this seal four hundred years before me. Every Grand Vizier since has inherited it, along with the request not to open the book.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005466</GUID>
+      <!-- Text | Orient_Story_S13_AskWhy | What are you afraid of? -->
+      <Text>What are you afraid of?</Text>
+    </Text>
+    <Text>
+      <GUID>1404005467</GUID>
+      <!-- Text | Orient_Story_S13_AskNomads | The Nomads have a right to their water. -->
+      <Text>The Nomads have a right to their water.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005468</GUID>
+      <!-- Text | Orient_Story_S13_ReplyWhy | Of those who are only waiting for a reason. The Sultan is opening harbours, building schools, entering land under people's names. Half the court calls it treason.&lt;br/&gt;Show them that a city once died of what the court commanded, and they will bury every reform along with it. -->
+      <Text>Of those who are only waiting for a reason. The Sultan is opening harbours, building schools, entering land under people's names. Half the court calls it treason.&lt;br/&gt;Show them that a city once died of what the court commanded, and they will bury every reform along with it.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005469</GUID>
+      <!-- Text | Orient_Story_S13_ReplyNomads | Certainly. And the schools where their children learn to read? They close on the day the court loses face.&lt;br/&gt;I am not defending a lie. I am defending what is still too tender to survive it. -->
+      <Text>Certainly. And the schools where their children learn to read? They close on the day the court loses face.&lt;br/&gt;I am not defending a lie. I am defending what is still too tender to survive it.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005470</GUID>
+      <!-- Text | Orient_Story_S13_End | Let the Sultan decide for himself. -->
+      <Text>Let the Sultan decide for himself.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005471</GUID>
+      <!-- Text | Orient_Story_S14_Story | &lt;b&gt;Scaffolding, gold, and beside it foreign bankers with papers.&lt;/b&gt; The Sultan is coming, and half the court with him. The palace stands, but nobody sleeps in it yet. Everything is paid for with borrowed money, and the gentlemen with the papers smile very politely. -->
+      <Text>&lt;b&gt;Scaffolding, gold, and beside it foreign bankers with papers.&lt;/b&gt; The Sultan is coming, and half the court with him. The palace stands, but nobody sleeps in it yet. Everything is paid for with borrowed money, and the gentlemen with the papers smile very politely.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005472</GUID>
+      <!-- Text | Orient_Story_S14_Objective | Build three Palace Envoy Quarters -->
+      <Text>Build three Palace Envoy Quarters</Text>
+    </Text>
+    <Text>
+      <GUID>1404005473</GUID>
+      <!-- Text | Orient_Story_S14_Hint | You will find the quarters in the construction menu of the Sultan's Palace. Those already built count as well. -->
+      <Text>You will find the quarters in the construction menu of the Sultan's Palace. Those already built count as well.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005474</GUID>
+      <!-- Text | Orient_Story_S15_Story | &lt;b&gt;The hall still smells of fresh plaster, and nobody speaks.&lt;/b&gt; The Sultan has taken his seat. On the left stands the Grand Vizier, on the right Tariq Bey, Karim and Hamza, who squares his shoulders. On the table lie a sealed register and a single page. -->
+      <Text>&lt;b&gt;The hall still smells of fresh plaster, and nobody speaks.&lt;/b&gt; The Sultan has taken his seat. On the left stands the Grand Vizier, on the right Tariq Bey, Karim and Hamza, who squares his shoulders. On the table lie a sealed register and a single page.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005475</GUID>
+      <!-- Text | Orient_Story_S15_Objective | Decide the fate of the register -->
+      <Text>Decide the fate of the register</Text>
+    </Text>
+    <Text>
+      <GUID>1404005476</GUID>
+      <!-- Text | Orient_Story_S15_Sultan | I gave you an empty valley and a map. Now I hear that the valley was not empty, and the map not complete.&lt;br/&gt;I do not want flattery. I have enough of that at home. -->
+      <Text>I gave you an empty valley and a map. Now I hear that the valley was not empty, and the map not complete.&lt;br/&gt;I do not want flattery. I have enough of that at home.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005477</GUID>
+      <!-- Text | Orient_Story_S15_Opt_Vizier | Let the Grand Vizier speak first. -->
+      <Text>Let the Grand Vizier speak first.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005478</GUID>
+      <!-- Text | Orient_Story_S15_Vizier | Your Eminence, if we open this book, we open every book. Your reforms stand on thin paper. I beg you to leave it sealed.&lt;br/&gt;Not because it lies. Because it is right. -->
+      <Text>Your Eminence, if we open this book, we open every book. Your reforms stand on thin paper. I beg you to leave it sealed.&lt;br/&gt;Not because it lies. Because it is right.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005479</GUID>
+      <!-- Text | Orient_Story_S15_Opt_Hamza | And now Hamza, for the Nomads. -->
+      <Text>And now Hamza, for the Nomads.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005480</GUID>
+      <!-- Text | Orient_Story_S15_Hamza | My grandfather looked at the ground when he was asked about the city. In your school I learned to raise my head.&lt;br/&gt;We do not want to bring anyone down. We want it to be written somewhere. -->
+      <Text>My grandfather looked at the ground when he was asked about the city. In your school I learned to raise my head.&lt;br/&gt;We do not want to bring anyone down. We want it to be written somewhere.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005481</GUID>
+      <!-- Text | Orient_Story_S15_Open | Open the register. The water belongs to the Nomads. -->
+      <Text>Open the register. The water belongs to the Nomads.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005482</GUID>
+      <!-- Text | Orient_Story_S15_Seal | Leave it sealed. The reforms come first. -->
+      <Text>Leave it sealed. The reforms come first.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005483</GUID>
+      <!-- Text | Orient_Story_S15_Vizier_Opens | Grand Vizier, open it yourself. Then it is no scandal, but your greatest reform. -->
+      <Text>Grand Vizier, open it yourself. Then it is no scandal, but your greatest reform.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005484</GUID>
+      <!-- Text | Orient_Story_S15_Locked | The Grand Vizier lacks proof that the new order serves the people here. -->
+      <Text>The Grand Vizier lacks proof that the new order serves the people here.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005485</GUID>
+      <!-- Text | Orient_Story_End_Open_Nomads_Info | The wells belong to the Nomads again. Nomads are happier. -->
+      <Text>The wells belong to the Nomads again. Nomads are happier.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005486</GUID>
+      <!-- Text | Orient_Story_End_Open_Fields_Info | The wells are spared. The fields in Wadi Al Zahir yield more. -->
+      <Text>The wells are spared. The fields in Wadi Al Zahir yield more.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005487</GUID>
+      <!-- Text | Orient_Story_End_Open_Envoys_Info | The court has lost face. Envoys are less happy. -->
+      <Text>The court has lost face. Envoys are less happy.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005488</GUID>
+      <!-- Text | Orient_Story_End_Seal_Consulate_Info | The court shows its gratitude. Consulates issue Sultan's Seals faster. -->
+      <Text>The court shows its gratitude. Consulates issue Sultan's Seals faster.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005489</GUID>
+      <!-- Text | Orient_Story_End_Seal_Envoys_Info | The court shows its gratitude. Envoys pay more taxes. -->
+      <Text>The court shows its gratitude. Envoys pay more taxes.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005490</GUID>
+      <!-- Text | Orient_Story_End_Seal_Nomads_Info | The Nomads know what was burnt. They are less happy. -->
+      <Text>The Nomads know what was burnt. They are less happy.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005491</GUID>
+      <!-- Text | Orient_Story_End_Vizier_Nomads_Info | Nomads and city share the water by Al Zahir's number. Nomads are happier. -->
+      <Text>Nomads and city share the water by Al Zahir's number. Nomads are happier.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005492</GUID>
+      <!-- Text | Orient_Story_End_Vizier_Fields_Info | Nomads and city share the water by Al Zahir's number. The fields yield more. -->
+      <Text>Nomads and city share the water by Al Zahir's number. The fields yield more.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005493</GUID>
+      <!-- Text | Orient_Story_End_Vizier_Consulate_Info | The court stands behind the new order. Consulates issue Sultan's Seals faster. -->
+      <Text>The court stands behind the new order. Consulates issue Sultan's Seals faster.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005494</GUID>
+      <!-- Text | Orient_Story_S16_Objective | Read what happened afterwards -->
+      <Text>Read what happened afterwards</Text>
+    </Text>
+    <Text>
+      <GUID>1404005495</GUID>
+      <!-- Text | Orient_Story_S16_Vizier_Story | &lt;b&gt;The Grand Vizier breaks his own seal.&lt;/b&gt; It cracks softly, like dry wood. Then he turns the register around and slides it across the table, to the young man who can read. -->
+      <Text>&lt;b&gt;The Grand Vizier breaks his own seal.&lt;/b&gt; It cracks softly, like dry wood. Then he turns the register around and slides it across the table, to the young man who can read.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005496</GUID>
+      <!-- Text | Orient_Story_S16_Vizier_1 | A land register with the Nomads' names in it. Stones that stayed where they belong. You laid the answer before me, my friend, and I have been looking for it for thirty years.&lt;br/&gt;Read, Hamza. Aloud, please. The court is hard of hearing. -->
+      <Text>A land register with the Nomads' names in it. Stones that stayed where they belong. You laid the answer before me, my friend, and I have been looking for it for thirty years.&lt;br/&gt;Read, Hamza. Aloud, please. The court is hard of hearing.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005497</GUID>
+      <!-- Text | Orient_Story_S16_Vizier_Next | Hamza reads. -->
+      <Text>Hamza reads.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005498</GUID>
+      <!-- Text | Orient_Story_S16_Vizier_2 | Nomads and city now share the water by the old number, and my ancestor has his name back. Now I know what the title is for.&lt;br/&gt;When you arrived I hoped we would learn much from one another. I did not expect a whole court to listen. Look, there on the horizon stand the next surveyors. -->
+      <Text>Nomads and city now share the water by the old number, and my ancestor has his name back. Now I know what the title is for.&lt;br/&gt;When you arrived I hoped we would learn much from one another. I did not expect a whole court to listen. Look, there on the horizon stand the next surveyors.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005499</GUID>
+      <!-- Text | Orient_Story_S16_Vizier_End | Then let us keep learning. -->
+      <Text>Then let us keep learning.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005500</GUID>
+      <!-- Text | Orient_Story_S16_Seal_Story | &lt;b&gt;The page burns faster than one would think.&lt;/b&gt; The Grand Vizier thanks you with a bow deeper than it needs to be. The register goes back into its chest, and the reforms go on. -->
+      <Text>&lt;b&gt;The page burns faster than one would think.&lt;/b&gt; The Grand Vizier thanks you with a bow deeper than it needs to be. The register goes back into its chest, and the reforms go on.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005501</GUID>
+      <!-- Text | Orient_Story_S16_Seal_1 | Four hundred years we kept it. I am sure you reckoned wisely, sahib. I know something of reckoning.&lt;br/&gt;Outside, an old Nomad poured his cup into the sand when he heard. He did not say a word. I wish he had cursed. -->
+      <Text>Four hundred years we kept it. I am sure you reckoned wisely, sahib. I know something of reckoning.&lt;br/&gt;Outside, an old Nomad poured his cup into the sand when he heard. He did not say a word. I wish he had cursed.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005502</GUID>
+      <!-- Text | Orient_Story_S16_Seal_Next | And the governor? -->
+      <Text>And the governor?</Text>
+    </Text>
+    <Text>
+      <GUID>1404005503</GUID>
+      <!-- Text | Orient_Story_S16_Seal_2 | When you arrived I hoped we would learn much from one another. I suppose we have. You have learned from us how to keep silent.&lt;br/&gt;The map is complete again. I have put it in the drawer. -->
+      <Text>When you arrived I hoped we would learn much from one another. I suppose we have. You have learned from us how to keep silent.&lt;br/&gt;The map is complete again. I have put it in the drawer.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005504</GUID>
+      <!-- Text | Orient_Story_S16_Seal_End | The schools stay open. That will have to do. -->
+      <Text>The schools stay open. That will have to do.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005505</GUID>
+      <!-- Text | Orient_Story_S16_Open_Story | &lt;b&gt;The seal breaks, and nobody in the hall breathes.&lt;/b&gt; The Sultan reads the page twice. Then he calls for a pen. The Grand Vizier bows in silence and leaves, and half the court leaves with him. -->
+      <Text>&lt;b&gt;The seal breaks, and nobody in the hall breathes.&lt;/b&gt; The Sultan reads the page twice. Then he calls for a pen. The Grand Vizier bows in silence and leaves, and half the court leaves with him.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005506</GUID>
+      <!-- Text | Orient_Story_S16_Open_1 | The wells are in our name. My grandfather asked to be shown the place, three times, and he cannot even read.&lt;br/&gt;You may go on drawing water. We only have a number for you to keep to. You know it. -->
+      <Text>The wells are in our name. My grandfather asked to be shown the place, three times, and he cannot even read.&lt;br/&gt;You may go on drawing water. We only have a number for you to keep to. You know it.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005507</GUID>
+      <!-- Text | Orient_Story_S16_Open_Next | I know it. It is carved in stone. -->
+      <Text>I know it. It is carved in stone.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005508</GUID>
+      <!-- Text | Orient_Story_S16_Open_2 | The Sultan wrote the name into the map himself, just where the paper is so thin. The court will hold it against us for a long time.&lt;br/&gt;When you arrived I hoped we would learn much from one another. Tonight the beacon burns, for the caravan and for the steamer. I believe we have begun. -->
+      <Text>The Sultan wrote the name into the map himself, just where the paper is so thin. The court will hold it against us for a long time.&lt;br/&gt;When you arrived I hoped we would learn much from one another. Tonight the beacon burns, for the caravan and for the steamer. I believe we have begun.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005509</GUID>
+      <!-- Text | Orient_Story_S16_Open_End | Inshallah. -->
+      <Text>Inshallah.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005369</GUID>
+      <!-- Text | Portrait name: Grand Vizier | Grand Vizier -->
+      <Text>Grand Vizier</Text>
     </Text>
   </ModOp>
 </ModOps>

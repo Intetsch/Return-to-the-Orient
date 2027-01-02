@@ -58,8 +58,8 @@ flowchart TD
 | Szene | Ab | Bild | Aufgabe | Was man erfährt |
 | --- | --- | --- | --- | --- |
 | 2. Der trockene Schacht | Q03 | Beim Bau der Noria stoßen Arbeiter auf gemauerte Steine. | Drei Inschriftensteine finden | Hier stand vor Jahrhunderten schon eine Noria. |
-| 3. Kaffee bei Karim | Szene 2 | Rauch, Teppiche, Kamele im Hof der Festung. | Wasserpfeifen liefern | Die Inschrift ist eine Zahl: so viele Norias, nicht mehr. |
-| 4. Die Alten schweigen | Q04 | Ein Zelt voller Leute verstummt, als der Name der Stadt fällt. | Drei Nomadenhäuser besuchen | Die Nomaden nennen sie „die Stadt, die alles austrank“. |
+| 3. Kaffee bei Karim | Szene 2 | Rauch, Teppiche, Kamele im Hof der Festung. | 10 t Datteln zu Madame Kahinas Hafen liefern (Wasserpfeifen gibt es erst ab 1500 Gesandten) | Die Inschrift ist eine Zahl: so viele Norias, nicht mehr. |
+| 4. Die Alten schweigen | Q04 | Ein Zelt voller Leute verstummt, als der Name der Stadt fällt. | Drei Nomadengruppen bei den Zelten ansprechen | Die Nomaden nennen sie „die Stadt, die alles austrank“. |
 
 > Karim: „Eine Hand wäscht die andere, nicht wahr …?“ (vorhandene Sprachzeile)
 
@@ -142,16 +142,25 @@ Stand der Recherche: Landgesetz, Schulden und Cholera habe ich auf den verlinkte
 
 ## Offene Entscheidungen
 
-- [ ] In den Szenen 5 und 7 braucht die jeweils andere Antwort einen spürbaren Vorteil (etwa Geld oder Forschungspunkte), sonst nimmt jeder den Weg zum dritten Ende. Welchen?
-- [ ] Merker für die Szenen 5 und 7 bauen: Die Antwort schaltet ein FeatureUnlock frei (ActionUnlockAsset). In Szene 15 hängt es als RequiredUnlock an der passenden Antwort. Vorlagen aus dem Grundspiel: Quests 137107 und 137125 (Skyline Tower), 124560 (Finale von Angereb).
-- [ ] Im Spiel testen: Lassen sich Karims Preise per Quest ändern? Sonst anderen Preis für das zweite Ende wählen.
-- [ ] Karims Insel muss zuerst nach develop. Prüfen, ob sie in alten Spielständen erscheint.
+- [x] Vorteil der anderen Antwort: Szene 5 gibt 50.000, Szene 7 gibt 100.000 Münzen. Werte noch nicht im Spiel abgestimmt.
+- [x] Merker für die Szenen 5 und 7 (1404005322 und 1404005323) gebaut.
+- [x] Preis für das zweite Ende: unzufriedenere Nomaden statt teurerem Karim. Statt Einfluss zahlen die Gesandten mehr Steuern.
+- [ ] Karims Insel: Prüfen, ob sie in alten Spielständen erscheint. Ohne sie bleibt Szene 8 stecken.
 - [ ] Leylas Karawanenführer umbenennen, damit es nur einen Karim gibt.
-- [ ] Wer spricht den Großwesir? Bisher gibt es für ihn weder Porträt noch Stimme.
+- [x] Großwesir: eigenes Porträt (1404005354, Lord Northburg im Orient-Gewand aus 1404). Er ist nicht Al Zahir, sondern hat nur dessen Amt geerbt.
+- [ ] Großwesir: Eine Stimme fehlt.
+
+### Beim Bauen geändert
+
+- Szene 7 und 11 sind je zwei Quests (7a Foto, 7b Entscheidung, 11a Karim, 11b Forschungsaußenposten).
+- Szene 7a: Der Stein steht am Hafen, weil der Leuchtturm mit jeder Baustufe seine GUID wechselt.
+- Szene 12: Eine Noria weniger als bei Beginn, zehn Minuten lang. Eine feste Grenze würde nicht zu jeder Siedlungsgröße passen.
+- Szene 14: Drei Palast-Unterkünfte bauen, denn den Palast selbst verlangt schon Q15.
+- Al-Zahirs Gruß aus dem Intro („viel voneinander lernen“) kehrt in Szene 1 und in allen drei Epilogen wieder.
 
 ## Technische Umsetzung
 
-Noch nicht im Spiel getestet. Die Vorlagen stehen in der Vanilla-`assets.xml` (`/mnt/E/RDA/Anno1800RDAs/data/config/export/main/asset/assets.xml`, fast 300 MB: nur per grep oder Python durchsuchen).
+Alle Szenen sind gebaut. Im Spiel getestet ist bisher nur der Merker. Die Vorlagen stehen in der Vanilla-`assets.xml` (`/mnt/E/RDA/Anno1800RDAs/data/config/export/main/asset/assets.xml`, fast 300 MB: nur per grep oder Python durchsuchen).
 
 | Vorlage | GUID | Wofür |
 | --- | --- | --- |

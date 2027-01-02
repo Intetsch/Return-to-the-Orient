@@ -1,0 +1,716 @@
+<ModOps>
+
+    <!-- Story scene 15, the finale, starts after scene 14. The third answer needs flags A and B. Every answer starts its own epilogue -->
+    <ModOp Type="addNextSibling" GUID="114117">
+        <Asset>
+            <Template>Quest</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404005336</GUID>
+                    <Name>Orient_Story_S15_Audience</Name>
+                </Standard>
+                <Quest>
+                    <StarterMessage>
+                        <Notification>
+                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                            <Values>
+                                <CharacterNotification>
+                                    <Profile>137928</Profile>
+                                </CharacterNotification>
+                                <BaseNotification>
+                                    <NotificationText>1404005390</NotificationText>
+                                </BaseNotification>
+                                <NotificationSubtitle>
+                                    <Subtitle>1404005378</Subtitle>
+                                </NotificationSubtitle>
+                            </Values>
+                        </Notification>
+                    </StarterMessage>
+                    <SuccessMessage>
+                        <Notification>
+                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                            <Values>
+                                <CharacterNotification />
+                                <BaseNotification />
+                                <NotificationSubtitle />
+                            </Values>
+                        </Notification>
+                        <SuppressMessage>1</SuppressMessage>
+                    </SuccessMessage>
+                    <FailureMessage>
+                        <Notification>
+                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                            <Values>
+                                <CharacterNotification />
+                                <BaseNotification />
+                                <NotificationSubtitle />
+                            </Values>
+                        </Notification>
+                        <SuppressMessage>1</SuppressMessage>
+                    </FailureMessage>
+                    <SelectionReminderMessage>
+                        <Notification>
+                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                            <Values>
+                                <CharacterNotification />
+                                <BaseNotification />
+                                <NotificationSubtitle />
+                            </Values>
+                        </Notification>
+                        <SuppressMessage>1</SuppressMessage>
+                    </SelectionReminderMessage>
+                    <AbortedManuallyMessage>
+                        <Notification>
+                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                            <Values>
+                                <CharacterNotification />
+                                <BaseNotification />
+                                <NotificationSubtitle />
+                            </Values>
+                        </Notification>
+                        <SuppressMessage>1</SuppressMessage>
+                    </AbortedManuallyMessage>
+                    <AbortedAutomaticallyMessage>
+                        <Notification>
+                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                            <Values>
+                                <CharacterNotification />
+                                <BaseNotification />
+                                <NotificationSubtitle />
+                            </Values>
+                        </Notification>
+                        <SuppressMessage>1</SuppressMessage>
+                    </AbortedAutomaticallyMessage>
+                    <InvitationMessage>
+                        <Notification>
+                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                            <Values>
+                                <CharacterNotification />
+                                <BaseNotification />
+                                <NotificationSubtitle />
+                            </Values>
+                        </Notification>
+                        <SuppressMessage>1</SuppressMessage>
+                    </InvitationMessage>
+                    <EscortShipSelectedMessage>
+                        <Notification>
+                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                            <Values>
+                                <CharacterNotification />
+                                <BaseNotification />
+                                <NotificationSubtitle />
+                            </Values>
+                        </Notification>
+                        <SuppressMessage>1</SuppressMessage>
+                    </EscortShipSelectedMessage>
+                    <ReminderMessage>
+                        <Notification>
+                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                            <Values>
+                                <CharacterNotification />
+                                <BaseNotification />
+                                <NotificationSubtitle />
+                            </Values>
+                        </Notification>
+                        <SuppressMessage>1</SuppressMessage>
+                    </ReminderMessage>
+                    <ResolveConfirmationMessage>
+                        <Notification>
+                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                            <Values>
+                                <CharacterNotification />
+                                <BaseNotification />
+                                <NotificationSubtitle />
+                            </Values>
+                        </Notification>
+                        <SuppressMessage>1</SuppressMessage>
+                    </ResolveConfirmationMessage>
+                    <InvitationSmugglerQuestMessage>
+                        <Notification>
+                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                            <Values>
+                                <CharacterNotification />
+                                <BaseNotification />
+                                <NotificationSubtitle />
+                            </Values>
+                        </Notification>
+                        <SuppressMessage>1</SuppressMessage>
+                    </InvitationSmugglerQuestMessage>
+                    <SmugglerQuestTradingStationReached>
+                        <Notification>
+                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                            <Values>
+                                <CharacterNotification />
+                                <BaseNotification />
+                                <NotificationSubtitle />
+                            </Values>
+                        </Notification>
+                        <SuppressMessage>1</SuppressMessage>
+                    </SmugglerQuestTradingStationReached>
+                    <StartInvitationGiveItemMessage>
+                        <Notification>
+                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                            <Values>
+                                <CharacterNotification />
+                                <BaseNotification />
+                                <NotificationSubtitle />
+                            </Values>
+                        </Notification>
+                    </StartInvitationGiveItemMessage>
+                    <StartFollowShipMessage>
+                        <Notification>
+                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                            <Values>
+                                <CharacterNotification />
+                                <BaseNotification />
+                                <NotificationSubtitle />
+                            </Values>
+                        </Notification>
+                    </StartFollowShipMessage>
+                    <OnQuestStart>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnQuestStart>
+                    <OnQuestDeclined>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnQuestDeclined>
+                    <OnQuestActive>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnQuestActive>
+                    <OnQuestAborted>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnQuestAborted>
+                    <OnQuestTimedOut>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnQuestTimedOut>
+                    <OnActiveQuestTimedOut>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnActiveQuestTimedOut>
+                    <OnQuestFailed>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnQuestFailed>
+                    <OnQuestDiscarded>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnQuestDiscarded>
+                    <OnQuestSucceeded>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnQuestSucceeded>
+                    <OnQuestEnd>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnQuestEnd>
+                    <OnPhotographySuccessNewspaperAction>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <Action />
+                            <ActionForceNewspaper />
+                        </Values>
+                    </OnPhotographySuccessNewspaperAction>
+                    <QuestGiver>137928</QuestGiver>
+                    <StoryText>1404005474</StoryText>
+                    <MaxCallOut>1</MaxCallOut>
+                    <MaxSolveCount>1</MaxSolveCount>
+                    <CountForQuestLimit>0</CountForQuestLimit>
+                    <QuestTimeLimit>0</QuestTimeLimit>
+                    <QuestCategory>GGJQuest</QuestCategory>
+                    <QuestActivation>QuestStart</QuestActivation>
+                    <IsAbortable>0</IsAbortable>
+                    <DelayTimer>3000</DelayTimer>
+                    <ConfirmOnReachedCondition>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ConditionQuestResolveConfirmation />
+                            <Condition />
+                            <ConditionQuestObjective />
+                        </Values>
+                    </ConfirmOnReachedCondition>
+                    <HasExclusiveQuestGiver>0</HasExclusiveQuestGiver>
+                    <QuestSessionDependencies>
+                        <Item>
+                            <SessionOrRegion>1404000000</SessionOrRegion>
+                        </Item>
+                    </QuestSessionDependencies>
+                    <QuestBookBackground>data/ui/2kimages/main/assets16/questbackground/bg_quest_orient.png</QuestBookBackground>
+                    <ReputationQuestFail>
+                        <ReputationFailList />
+                    </ReputationQuestFail>
+                    <HasStarterSpeechBubble>0</HasStarterSpeechBubble>
+                    <StarterSpeechBubble>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <Condition />
+                            <ConditionTutorialInteraction />
+                        </Values>
+                    </StarterSpeechBubble>
+                    <SuccessSpeechBubble>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <Condition />
+                            <ConditionTutorialInteraction />
+                        </Values>
+                    </SuccessSpeechBubble>
+                </Quest>
+                <PreConditionList>
+                    <Condition>
+                        <Template>ConditionQuestState</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionQuestState>
+                                <ConditionQuestStateStates>Reached</ConditionQuestStateStates>
+                                <ConditionQuestStateQuestGUID>1404005335</ConditionQuestStateQuestGUID>
+                            </ConditionQuestState>
+                        </Values>
+                    </Condition>
+                </PreConditionList>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>The Audience</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Reward>
+                    <RewardAssets />
+                    <RewardReputation />
+                    <GenerateIgnoreUnlocks>1</GenerateIgnoreUnlocks>
+                </Reward>
+                <Objectives>
+                    <WinConditions>
+                        <Item>
+                            <Objective>
+                                <Template>DecisionObjective</Template>
+                                <Values>
+                                    <ConditionQuestObjective>
+                                        <TextCombinedContextValue>1404005475</TextCombinedContextValue>
+                                        <QuestTrackerIcon>data/ui/2kimages/main/icons/icon_proposals_negotiate.png</QuestTrackerIcon>
+                                    </ConditionQuestObjective>
+                                    <ConditionQuestDecision>
+                                        <DecisionBG>data/ui/2kimages/main/assets16/decision_quest/bg_decision_quest_orient.png</DecisionBG>
+                                        <DecisionList>
+                                            <Item>
+                                                <Decision>
+                                                    <Template>ConditionDecision</Template>
+                                                    <Values>
+                                                        <Condition />
+                                                        <ConditionDecision>
+                                                            <DecisionFluffText>1404005476</DecisionFluffText>
+                                                            <DecisionPortrait>1404004628</DecisionPortrait>
+                                                            <DecisionOptionList>
+                                                                <Item>
+                                                                    <DecisionOption>
+                                                                        <Template>ConditionDecisionOption</Template>
+                                                                        <Values>
+                                                                            <Condition>
+                                                                                <LinkAllActionsToQuest>1</LinkAllActionsToQuest>
+                                                                            </Condition>
+                                                                            <ConditionDecisionOption>
+                                                                                <DecisionOptionText>1404005477</DecisionOptionText>
+                                                                                <FollowUpDecisionList>
+                                                                                    <Item>
+                                                                                        <FollowUpDecision>
+                                                                                            <Template>ConditionDecision</Template>
+                                                                                            <Values>
+                                                                                                <Condition />
+                                                                                                <ConditionDecision>
+                                                                                                    <DecisionFluffText>1404005478</DecisionFluffText>
+                                                                                                    <DecisionPortrait>1404005354</DecisionPortrait>
+                                                                                                    <DecisionOptionList>
+                                                                                                        <Item>
+                                                                                                            <DecisionOption>
+                                                                                                                <Template>ConditionDecisionOption</Template>
+                                                                                                                <Values>
+                                                                                                                    <Condition>
+                                                                                                                        <LinkAllActionsToQuest>1</LinkAllActionsToQuest>
+                                                                                                                    </Condition>
+                                                                                                                    <ConditionDecisionOption>
+                                                                                                                        <DecisionOptionText>1404005479</DecisionOptionText>
+                                                                                                                        <FollowUpDecisionList>
+                                                                                                                            <Item>
+                                                                                                                                <FollowUpDecision>
+                                                                                                                                    <Template>ConditionDecision</Template>
+                                                                                                                                    <Values>
+                                                                                                                                        <Condition />
+                                                                                                                                        <ConditionDecision>
+                                                                                                                                            <DecisionFluffText>1404005480</DecisionFluffText>
+                                                                                                                                            <DecisionPortrait>1404000154</DecisionPortrait>
+                                                                                                                                            <DecisionOptionList>
+                                                                                                                                                <Item>
+                                                                                                                                                    <DecisionOption>
+                                                                                                                                                        <Template>ConditionDecisionOption</Template>
+                                                                                                                                                        <Values>
+                                                                                                                                                            <Condition>
+                                                                                                                                                                <LinkAllActionsToQuest>1</LinkAllActionsToQuest>
+                                                                                                                                                            </Condition>
+                                                                                                                                                            <ConditionDecisionOption>
+                                                                                                                                                                <DecisionOptionText>1404005481</DecisionOptionText>
+                                                                                                                                                                <ActionList>
+                                                                                                                                                                    <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                                                                                                                                                    <Values>
+                                                                                                                                                                        <ActionList>
+                                                                                                                                                                            <Actions>
+                                                                                                                                                                                <Item>
+                                                                                                                                                                                    <Action>
+                                                                                                                                                                                        <Template>ActionStartQuest</Template>
+                                                                                                                                                                                        <Values>
+                                                                                                                                                                                            <Action />
+                                                                                                                                                                                            <ActionStartQuest>
+                                                                                                                                                                                                <Quest>1404005337</Quest>
+                                                                                                                                                                                                <QuestSession>1404000000</QuestSession>
+                                                                                                                                                                                            </ActionStartQuest>
+                                                                                                                                                                                        </Values>
+                                                                                                                                                                                    </Action>
+                                                                                                                                                                                </Item>
+                                                                                                                                                                            </Actions>
+                                                                                                                                                                        </ActionList>
+                                                                                                                                                                    </Values>
+                                                                                                                                                                </ActionList>
+                                                                                                                                                                <HideDecisionPanelAfterChoice>1</HideDecisionPanelAfterChoice>
+                                                                                                                                                            </ConditionDecisionOption>
+                                                                                                                                                        </Values>
+                                                                                                                                                    </DecisionOption>
+                                                                                                                                                </Item>
+                                                                                                                                                <Item>
+                                                                                                                                                    <DecisionOption>
+                                                                                                                                                        <Template>ConditionDecisionOption</Template>
+                                                                                                                                                        <Values>
+                                                                                                                                                            <Condition>
+                                                                                                                                                                <LinkAllActionsToQuest>1</LinkAllActionsToQuest>
+                                                                                                                                                            </Condition>
+                                                                                                                                                            <ConditionDecisionOption>
+                                                                                                                                                                <DecisionOptionText>1404005482</DecisionOptionText>
+                                                                                                                                                                <ActionList>
+                                                                                                                                                                    <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                                                                                                                                                    <Values>
+                                                                                                                                                                        <ActionList>
+                                                                                                                                                                            <Actions>
+                                                                                                                                                                                <Item>
+                                                                                                                                                                                    <Action>
+                                                                                                                                                                                        <Template>ActionStartQuest</Template>
+                                                                                                                                                                                        <Values>
+                                                                                                                                                                                            <Action />
+                                                                                                                                                                                            <ActionStartQuest>
+                                                                                                                                                                                                <Quest>1404005338</Quest>
+                                                                                                                                                                                                <QuestSession>1404000000</QuestSession>
+                                                                                                                                                                                            </ActionStartQuest>
+                                                                                                                                                                                        </Values>
+                                                                                                                                                                                    </Action>
+                                                                                                                                                                                </Item>
+                                                                                                                                                                            </Actions>
+                                                                                                                                                                        </ActionList>
+                                                                                                                                                                    </Values>
+                                                                                                                                                                </ActionList>
+                                                                                                                                                                <HideDecisionPanelAfterChoice>1</HideDecisionPanelAfterChoice>
+                                                                                                                                                            </ConditionDecisionOption>
+                                                                                                                                                        </Values>
+                                                                                                                                                    </DecisionOption>
+                                                                                                                                                </Item>
+                                                                                                                                                <Item>
+                                                                                                                                                    <DecisionOption>
+                                                                                                                                                        <Template>ConditionDecisionOption</Template>
+                                                                                                                                                        <Values>
+                                                                                                                                                            <Condition>
+                                                                                                                                                                <LinkAllActionsToQuest>1</LinkAllActionsToQuest>
+                                                                                                                                                            </Condition>
+                                                                                                                                                            <ConditionDecisionOption>
+                                                                                                                                                                <DecisionOptionText>1404005483</DecisionOptionText>
+                                                                                                                                                                <UnlockRequirements>
+                                                                                                                                                                    <Item>
+                                                                                                                                                                        <RequiredUnlock>1404005322</RequiredUnlock>
+                                                                                                                                                                    </Item>
+                                                                                                                                                                    <Item>
+                                                                                                                                                                        <RequiredUnlock>1404005323</RequiredUnlock>
+                                                                                                                                                                    </Item>
+                                                                                                                                                                </UnlockRequirements>
+                                                                                                                                                                <UnlockInfotipDescription>1404005484</UnlockInfotipDescription>
+                                                                                                                                                                <ActionList>
+                                                                                                                                                                    <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                                                                                                                                                    <Values>
+                                                                                                                                                                        <ActionList>
+                                                                                                                                                                            <Actions>
+                                                                                                                                                                                <Item>
+                                                                                                                                                                                    <Action>
+                                                                                                                                                                                        <Template>ActionStartQuest</Template>
+                                                                                                                                                                                        <Values>
+                                                                                                                                                                                            <Action />
+                                                                                                                                                                                            <ActionStartQuest>
+                                                                                                                                                                                                <Quest>1404005339</Quest>
+                                                                                                                                                                                                <QuestSession>1404000000</QuestSession>
+                                                                                                                                                                                            </ActionStartQuest>
+                                                                                                                                                                                        </Values>
+                                                                                                                                                                                    </Action>
+                                                                                                                                                                                </Item>
+                                                                                                                                                                            </Actions>
+                                                                                                                                                                        </ActionList>
+                                                                                                                                                                    </Values>
+                                                                                                                                                                </ActionList>
+                                                                                                                                                                <HideDecisionPanelAfterChoice>1</HideDecisionPanelAfterChoice>
+                                                                                                                                                            </ConditionDecisionOption>
+                                                                                                                                                        </Values>
+                                                                                                                                                    </DecisionOption>
+                                                                                                                                                </Item>
+                                                                                                                                            </DecisionOptionList>
+                                                                                                                                        </ConditionDecision>
+                                                                                                                                    </Values>
+                                                                                                                                </FollowUpDecision>
+                                                                                                                            </Item>
+                                                                                                                        </FollowUpDecisionList>
+                                                                                                                    </ConditionDecisionOption>
+                                                                                                                </Values>
+                                                                                                            </DecisionOption>
+                                                                                                        </Item>
+                                                                                                    </DecisionOptionList>
+                                                                                                </ConditionDecision>
+                                                                                            </Values>
+                                                                                        </FollowUpDecision>
+                                                                                    </Item>
+                                                                                </FollowUpDecisionList>
+                                                                            </ConditionDecisionOption>
+                                                                        </Values>
+                                                                    </DecisionOption>
+                                                                </Item>
+                                                            </DecisionOptionList>
+                                                        </ConditionDecision>
+                                                    </Values>
+                                                </Decision>
+                                            </Item>
+                                        </DecisionList>
+                                    </ConditionQuestDecision>
+                                </Values>
+                            </Objective>
+                        </Item>
+                    </WinConditions>
+                    <WinConditionCompletionOrder>Linear</WinConditionCompletionOrder>
+                </Objectives>
+                <QuestOptional>
+                    <HasStarterObject>None</HasStarterObject>
+                    <StarterObject>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <Condition />
+                            <ConditionStarterObject />
+                            <ConditionQuestObjective />
+                            <ConditionPropsSessionSettings />
+                        </Values>
+                    </StarterObject>
+                </QuestOptional>
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404005474</GUID>
+                    <Name>Orient_Story_S15_Story</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>&lt;b&gt;The hall still smells of fresh plaster, and nobody speaks.&lt;/b&gt; The Sultan has taken his seat. On the left stands the Grand Vizier, on the right Tariq Bey, Karim and Hamza, who squares his shoulders. On the table lie a sealed register and a single page.</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404005475</GUID>
+                    <Name>Orient_Story_S15_Objective</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Decide the fate of the register</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404005476</GUID>
+                    <Name>Orient_Story_S15_Sultan</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>I gave you an empty valley and a map. Now I hear that the valley was not empty, and the map not complete.&lt;br/&gt;I do not want flattery. I have enough of that at home.</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404005477</GUID>
+                    <Name>Orient_Story_S15_Opt_Vizier</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Let the Grand Vizier speak first.</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404005478</GUID>
+                    <Name>Orient_Story_S15_Vizier</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Your Eminence, if we open this book, we open every book. Your reforms stand on thin paper. I beg you to leave it sealed.&lt;br/&gt;Not because it lies. Because it is right.</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404005479</GUID>
+                    <Name>Orient_Story_S15_Opt_Hamza</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>And now Hamza, for the Nomads.</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404005480</GUID>
+                    <Name>Orient_Story_S15_Hamza</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>My grandfather looked at the ground when he was asked about the city. In your school I learned to raise my head.&lt;br/&gt;We do not want to bring anyone down. We want it to be written somewhere.</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404005481</GUID>
+                    <Name>Orient_Story_S15_Open</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Open the register. The water belongs to the Nomads.</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404005482</GUID>
+                    <Name>Orient_Story_S15_Seal</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Leave it sealed. The reforms come first.</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404005483</GUID>
+                    <Name>Orient_Story_S15_Vizier_Opens</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Grand Vizier, open it yourself. Then it is no scandal, but your greatest reform.</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404005484</GUID>
+                    <Name>Orient_Story_S15_Locked</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>The Grand Vizier lacks proof that the new order serves the people here.</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+</ModOps>

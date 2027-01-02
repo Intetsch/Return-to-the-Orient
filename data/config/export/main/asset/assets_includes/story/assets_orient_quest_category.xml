@@ -1,0 +1,49 @@
+<ModOps>
+
+    <!-- Own quest category for the Orient: headline and desert background in quest tracker and quest book.
+         The game ties the background to the quest type (QuestCategory) and the headline to the category slot.
+         Only a few types have a background, so one has to be reused:
+         - Orient quests use GGJQuest. The mod replaces its two images (bg_questtracker_ggj, btn_quest_card_ggj).
+         - GGJQuest belongs to the scenario Eden Burning. 91 of its 94 quests never show in the tracker.
+           The three visible ones move to HappyEventQuest, which vanilla does not use for any quest.
+           They keep headline, type name and minimap tokens and only lose the background. -->
+
+    <!-- Eden Burning: build settlement, build dam, finish dam -->
+    <ModOp Type="replace" GUID="137955,137977,139804" Path="/Values/Quest/QuestCategory">
+        <QuestCategory>HappyEventQuest</QuestCategory>
+    </ModOp>
+
+    <!-- quest tracker -->
+    <ModOp Type="replace" GUID="500060" Path="/Values/QuestTrackerScene/QuestCategoryAssignment/HappyEventQuest/Category">
+        <Category>DLC12Quest</Category>
+    </ModOp>
+    <ModOp Type="replace" GUID="500060" Path="/Values/QuestTrackerScene/QuestTypes/HappyEventQuest/Name">
+        <Name>143047</Name>
+    </ModOp>
+    <ModOp Type="replace" GUID="500060" Path="/Values/QuestTrackerScene/QuestTypes/GGJQuest/Name">
+        <Name>2416</Name>
+    </ModOp>
+    <ModOp Type="replace" GUID="500060" Path="/Values/QuestTrackerScene/QuestCategories/GGJ">
+        <GGJ>
+            <CategoryHeadline>1404000006</CategoryHeadline>
+        </GGJ>
+        <DLC12Quest>
+            <Icon>502418</Icon>
+            <CategoryHeadline>143048</CategoryHeadline>
+        </DLC12Quest>
+    </ModOp>
+
+    <!-- quest book -->
+    <ModOp Type="replace" GUID="500919" Path="/Values/QuestBookScene/QuestBookCategoryAssignment/HappyEventQuest/Category">
+        <Category>DLC12Quest</Category>
+    </ModOp>
+    <ModOp Type="replace" GUID="500919" Path="/Values/QuestBookScene/QuestBookCategories/GGJ">
+        <GGJ>
+            <Text>1404000006</Text>
+        </GGJ>
+        <DLC12Quest>
+            <Text>143048</Text>
+        </DLC12Quest>
+    </ModOp>
+
+</ModOps>

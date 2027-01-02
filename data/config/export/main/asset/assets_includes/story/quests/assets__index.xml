@@ -16,4 +16,29 @@
     <Include File="assets__orient_q14_scholars_300.xml" />
     <Include File="assets__orient_q15_sultans_palace.xml" />
 
+    <!-- The Sealed Register, see .misc_data/storyboard.md -->
+    <Include File="assets__orient_story_s01_map.xml" />
+    <Include File="assets__orient_story_s02_stones.xml" />
+    <Include File="assets__orient_story_s03a_dates.xml" />
+    <Include File="assets__orient_story_s03b_coffee.xml" />
+    <Include File="assets__orient_story_s04_elders.xml" />
+    <Include File="assets__orient_story_messages.xml" />
+    <Include File="assets__orient_story_flags.xml" />
+    <Include File="assets__orient_story_s05_surveyor.xml" />
+    <Include File="assets__orient_story_s06_archive.xml" />
+    <Include File="assets__orient_story_s07a_bedrock.xml" />
+    <Include File="assets__orient_story_s07b_finds.xml" />
+    <Include File="assets__orient_story_s08_steamer.xml" />
+    <Include File="assets__orient_story_s09_quarantine.xml" />
+    <Include File="assets__orient_story_s10_floorplan.xml" />
+    <Include File="assets__orient_story_s11a_page.xml" />
+    <Include File="assets__orient_story_s11b_truth.xml" />
+    <Include File="assets__orient_story_s12_dry_well.xml" />
+    <Include File="assets__orient_story_s13_telegram.xml" />
+    <Include File="assets__orient_story_s14_palace.xml" />
+    <Include File="assets__orient_story_s15_audience.xml" />
+    <Include File="assets__orient_story_s16_buffs.xml" />
+    <Include File="assets__orient_story_s16_epilogues.xml" />
+    <Include File="assets__orient_story_tips.xml" />
+
 </ModOps>
